@@ -66,28 +66,24 @@
           {
             "id": "nodes",
             "title": "Nodes",
-            "dataType": "keyedStringCollection",
-            "alternates": [
-              {
-                "id": "nodes",
-                "dataType": "keyedObjectCollection",
-                "subFormId": "legacy/molang_expression"
-              },
-              {
-                "id": "nodes",
-                "dataType": "float"
-              }
-            ],
+            "dataType": "object",
             "isRequired": true
           },
           {
             "id": "type",
             "title": "Type",
-            "dataType": "string",
+            "dataType": "stringEnum",
+            "choices": [
+              {
+                "id": "linear",
+                "title": "Linear"
+              }
+            ],
+            "mustMatchChoices": true,
             "isRequired": true
           }
         ],
-        "dataVersion": "1.26.70"
+        "dataVersion": "1.27.0"
       },
       "alternates": []
     },
@@ -107,5 +103,5 @@
     }
   ],
   "id": "particle_effect",
-  "dataVersion": "1.26.70"
+  "dataVersion": "1.27.0"
 }

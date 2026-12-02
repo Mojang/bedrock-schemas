@@ -11,14 +11,6 @@
  * 
  * minecraft:collision_box Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:collision_box": {
-  "height": 0.6,
-  "width": 0.35
-}
-
-
 Armor Stand - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json
 
 "minecraft:collision_box": {
@@ -50,6 +42,14 @@ Blaze - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/ent
   "width": 0.5
 }
 
+
+Boat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json
+
+"minecraft:collision_box": {
+  "height": 0.455,
+  "width": 1.4
+}
+
  */
 
 import * as jsoncommon from '../../../common';
@@ -66,11 +66,11 @@ export default interface MinecraftCollisionBox {
    * assumed to be 0.
    * 
    * Sample Values:
-   * Allay: 0.6
-   *
    * Armor Stand: 1.975
    *
    * Arrow: 0.25
+   *
+   * Bat: 0.9
    *
    */
   height?: number;
@@ -81,11 +81,12 @@ export default interface MinecraftCollisionBox {
    * will be assumed to be 0.
    * 
    * Sample Values:
-   * Allay: 0.35
-   *
    * Armor Stand: 0.5
    *
    * Arrow: 0.25
+   *
+   *
+   * Boat: 1.4
    *
    */
   width?: number;

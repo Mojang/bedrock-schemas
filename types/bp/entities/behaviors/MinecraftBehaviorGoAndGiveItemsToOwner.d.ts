@@ -10,21 +10,6 @@
  * Entity Behaviors Documentation - minecraft:behavior.go_and_give_items_to_owner
  * 
  * minecraft:behavior.go_and_give_items_to_owner Samples
-
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.go_and_give_items_to_owner": {
-  "on_item_throw": [
-    {
-      "event": "pickup_item_delay",
-      "target": "self"
-    }
-  ],
-  "priority": 4,
-  "run_speed": 8,
-  "throw_sound": "item_thrown"
-}
-
  */
 
 import * as jsoncommon from '../../../common';
@@ -42,10 +27,6 @@ export default interface MinecraftBehaviorGoAndGiveItemsToOwner {
   /**
    * @remarks
    * Event(s) to run when this mob throws items.
-   * 
-   * Sample Values:
-   * Allay: [{"event":"pickup_item_delay","target":"self"}]
-   *
    */
   on_item_throw?: MinecraftBehaviorGoAndGiveItemsToOwnerOnItemThrow[];
 
@@ -54,10 +35,6 @@ export default interface MinecraftBehaviorGoAndGiveItemsToOwner {
    * As priority approaches 0, the priority is increased. The higher the
    * priority, the sooner this behavior will be executed as a 
    * goal.
-   * 
-   * Sample Values:
-   * Allay: 4
-   *
    */
   priority?: number;
 
@@ -71,10 +48,6 @@ export default interface MinecraftBehaviorGoAndGiveItemsToOwner {
   /**
    * @remarks
    * Sets the entity's speed when running toward the owner.
-   * 
-   * Sample Values:
-   * Allay: 8
-   *
    */
   run_speed?: number;
 
@@ -87,10 +60,6 @@ export default interface MinecraftBehaviorGoAndGiveItemsToOwner {
   /**
    * @remarks
    * Sound to play when this mob throws an item.
-   * 
-   * Sample Values:
-   * Allay: "item_thrown"
-   *
    */
   throw_sound?: MinecraftBehaviorGoAndGiveItemsToOwnerThrowSound;
 

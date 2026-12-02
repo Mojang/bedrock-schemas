@@ -176,21 +176,6 @@
         ]
       },
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:hurt_on_condition/",
-            "content": [
-              {
-                "cause": "lava",
-                "damage_per_tick": 4,
-                "filters": {
-                  "subject": "self",
-                  "test": "in_lava"
-                }
-              }
-            ]
-          }
-        ],
         "/vanilla/behavior_pack/entities/armor_stand.json": [
           {
             "path": "/minecraft:entity/components/minecraft:hurt_on_condition/",
@@ -207,6 +192,20 @@
               }
             ]
           }
+        ],
+        "/vanilla/behavior_pack/entities/arrow.json": [
+          {
+            "path": "/minecraft:entity/components/minecraft:hurt_on_condition/",
+            "content": [
+              {
+                "cause": "lava",
+                "damage_per_tick": 4,
+                "filters": {
+                  "test": "in_lava"
+                }
+              }
+            ]
+          }
         ]
       }
     }
@@ -214,23 +213,6 @@
   "description": "Defines a set of conditions under which an entity should take damage.",
   "title": "Hurt On Condition",
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:hurt_on_condition/",
-        "content": {
-          "damage_conditions": [
-            {
-              "cause": "lava",
-              "damage_per_tick": 4,
-              "filters": {
-                "subject": "self",
-                "test": "in_lava"
-              }
-            }
-          ]
-        }
-      }
-    ],
     "/vanilla/behavior_pack/entities/armor_stand.json": [
       {
         "path": "/minecraft:entity/components/minecraft:hurt_on_condition/",
@@ -295,6 +277,23 @@
               "damage_per_tick": 1,
               "filters": {
                 "test": "in_contact_with_water"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "/vanilla/behavior_pack/entities/boat.json": [
+      {
+        "path": "/minecraft:entity/components/minecraft:hurt_on_condition/",
+        "content": {
+          "damage_conditions": [
+            {
+              "cause": "lava",
+              "damage_per_tick": 4,
+              "filters": {
+                "subject": "self",
+                "test": "in_lava"
               }
             }
           ]

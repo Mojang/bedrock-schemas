@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Entity OnExpireCommandsStorage",
+  "properties": {
+    "spawn_aoe_cloud": {
+      "title": "Spawn Aoe Cloud",
+      "description": "Spawns an area effect cloud at the impact point that applies potion effects to entities inside it over time",
+      "$ref": "./entity_spawnaoecloudsubcomponentdefinition.schema.json",
+      "defaultSnippets": [
+        {
+          "label": "Entity SpawnAoECloudSubcomponentDefinition",
+          "description": "Spawns an area effect cloud at the impact point that applies potion effects to entities inside it over time",
+          "body": {
+            "affect_owner": true,
+            "duration": 0,
+            "particle": "mobspellambient",
+            "potion": -1,
+            "radius": 0,
+            "radius_on_use": -1,
+            "reapplication_delay": 0
+          }
+        }
+      ]
+    },
+    "spawn_chance": {
+      "title": "Spawn Chance",
+      "description": "Conditionally spawns one or two groups of entities at the impact location and optionally fires events on each spawned entity.",
+      "$ref": "./entity_spawnchancesubcomponentdefinition.schema.json",
+      "defaultSnippets": [
+        {
+          "label": "Entity SpawnChanceSubcomponentDefinition",
+          "description": "Conditionally spawns one or two groups of entities at the impact location and optionally fires events on each spawned entity.",
+          "body": {
+            "first_spawn_chance": 0,
+            "first_spawn_count": 0,
+            "on_spawn": [],
+            "second_spawn_chance": 0,
+            "second_spawn_count": 0,
+            "spawn_baby": false,
+            "spawn_definition": ""
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "StudioBridgeDiscoveryParams",
+  "fields": [
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeDiscoveryParams"
+}

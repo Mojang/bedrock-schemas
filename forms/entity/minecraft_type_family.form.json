@@ -75,15 +75,6 @@
         }
       ],
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:type_family/",
-            "content": [
-              "allay",
-              "mob"
-            ]
-          }
-        ],
         "/vanilla/behavior_pack/entities/armor_stand.json": [
           {
             "path": "/minecraft:entity/components/minecraft:type_family/",
@@ -121,23 +112,21 @@
               "mob"
             ]
           }
+        ],
+        "/vanilla/behavior_pack/entities/boat.json": [
+          {
+            "path": "/minecraft:entity/components/minecraft:type_family/",
+            "content": [
+              "boat",
+              "inanimate"
+            ]
+          }
         ]
       }
     }
   ],
   "title": "Type Family",
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:type_family/",
-        "content": {
-          "family": [
-            "allay",
-            "mob"
-          ]
-        }
-      }
-    ],
     "/vanilla/behavior_pack/entities/armor_stand.json": [
       {
         "path": "/minecraft:entity/components/minecraft:type_family/",
@@ -180,6 +169,17 @@
             "blaze",
             "monster",
             "mob"
+          ]
+        }
+      }
+    ],
+    "/vanilla/behavior_pack/entities/boat.json": [
+      {
+        "path": "/minecraft:entity/components/minecraft:type_family/",
+        "content": {
+          "family": [
+            "boat",
+            "inanimate"
           ]
         }
       }

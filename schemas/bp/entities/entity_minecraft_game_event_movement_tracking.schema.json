@@ -6,7 +6,7 @@
   "properties": {
     "emit_flap": {
       "title": "Emit Flap",
-      "description": "If true, the `flap` game event will be emitted when the entity moves through air.\n\nSample values:\n• allay: true",
+      "description": "If true, the `flap` game event will be emitted when the entity moves through air.\n\nSample values:\n• bat: true",
       "type": "boolean",
       "default": false
     },

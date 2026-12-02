@@ -36,13 +36,15 @@ Cow - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entit
   "family_types": [
     "baby_undead"
   ],
-  "seats": {
-    "position": [
-      0,
-      1,
-      0
-    ]
-  }
+  "seats": [
+    {
+      "position": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
 }
 
  * At /minecraft:entity/component_groups/minecraft:cow_adult/minecraft:rideable/: 
@@ -51,13 +53,15 @@ Cow - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entit
   "family_types": [
     "baby_undead"
   ],
-  "seats": {
-    "position": [
-      0,
-      1.15,
-      0
-    ]
-  }
+  "seats": [
+    {
+      "position": [
+        0,
+        1.15,
+        0
+      ]
+    }
+  ]
 }
 
 
@@ -280,7 +284,7 @@ export default interface MinecraftRideable {
    * Sample Values:
    * Chicken: {"position":[0,0.48,0]}
    *
-   * Cow: {"position":[0,1,0]}, {"position":[0,1.15,0]}
+   * Cow: [{"position":[0,1,0]}], [{"position":[0,1.15,0]}]
    *
    */
   seats?: MinecraftRideableSeats[];

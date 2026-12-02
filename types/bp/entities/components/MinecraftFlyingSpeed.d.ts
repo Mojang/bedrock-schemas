@@ -11,13 +11,6 @@
  * 
  * minecraft:flying_speed Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:flying_speed": {
-  "value": 0.1
-}
-
-
 Ender Dragon - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/ender_dragon.json
 
 "minecraft:flying_speed": {
@@ -39,8 +32,6 @@ export default interface MinecraftFlyingSpeed {
    * Flying speed in blocks per tick.
    * 
    * Sample Values:
-   * Allay: 0.1
-   *
    * Ender Dragon: 0.6
    *
    */

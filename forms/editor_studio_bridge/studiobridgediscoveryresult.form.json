@@ -1,0 +1,18 @@
+{
+  "id": "StudioBridgeDiscoveryResult",
+  "fields": [
+    {
+      "id": "contentTypes",
+      "title": "ContentTypes",
+      "dataType": "object",
+      "defaultValue": []
+    },
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeDiscoveryResult"
+}

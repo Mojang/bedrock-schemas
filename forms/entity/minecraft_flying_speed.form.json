@@ -30,12 +30,6 @@
       "defaultValue": 0.02,
       "dataType": "float",
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:flying_speed/",
-            "content": 0.1
-          }
-        ],
         "/vanilla/behavior_pack/entities/ender_dragon.json": [
           {
             "path": "/minecraft:entity/components/minecraft:flying_speed/",
@@ -48,14 +42,6 @@
   "description": "Speed in Blocks that this entity flies at.",
   "title": "Flying Speed",
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:flying_speed/",
-        "content": {
-          "value": 0.1
-        }
-      }
-    ],
     "/vanilla/behavior_pack/entities/ender_dragon.json": [
       {
         "path": "/minecraft:entity/components/minecraft:flying_speed/",

@@ -10,16 +10,6 @@
  * Entity Behaviors Documentation - minecraft:behavior.stay_near_noteblock
  * 
  * minecraft:behavior.stay_near_noteblock Samples
-
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.stay_near_noteblock": {
-  "speed": 8,
-  "start_distance": 16,
-  "stop_distance": 4,
-  "priority": 5
-}
-
  */
 
 import * as jsoncommon from '../../../common';
@@ -46,20 +36,12 @@ export default interface MinecraftBehaviorStayNearNoteblock {
    * As priority approaches 0, the priority is increased. The higher the
    * priority, the sooner this behavior will be executed as a 
    * goal.
-   * 
-   * Sample Values:
-   * Allay: 5
-   *
    */
   priority?: number;
 
   /**
    * @remarks
    * Sets the entity's speed when moving toward the block.
-   * 
-   * Sample Values:
-   * Allay: 8
-   *
    */
   speed?: number;
 
@@ -67,10 +49,6 @@ export default interface MinecraftBehaviorStayNearNoteblock {
    * @remarks
    * Sets the distance the entity needs to be away from the block to
    * attempt to start the goal.
-   * 
-   * Sample Values:
-   * Allay: 16
-   *
    */
   start_distance?: number;
 
@@ -78,10 +56,6 @@ export default interface MinecraftBehaviorStayNearNoteblock {
    * @remarks
    * Sets the distance from the block the entity will attempt to
    * reach.
-   * 
-   * Sample Values:
-   * Allay: 4
-   *
    */
   stop_distance?: number;
 

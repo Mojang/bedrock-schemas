@@ -11,7 +11,7 @@
  * 
  * minecraft:nameable Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
+Armor Stand - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json
 
 "minecraft:nameable": {}
 

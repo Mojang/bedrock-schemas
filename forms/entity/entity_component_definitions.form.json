@@ -2772,26 +2772,8 @@
       "dataType": "object"
     },
     {
-      "id": "minecraft:memory_behavior.flee_threat",
-      "title": "Flee Threat Minecraft Memory Behavior",
-      "description": "Dynamic value",
-      "dataType": "object"
-    },
-    {
-      "id": "minecraft:memory_behavior.follow_target",
-      "title": "Follow Target Minecraft Memory Behavior",
-      "description": "Dynamic value",
-      "dataType": "object"
-    },
-    {
-      "id": "minecraft:memory_sensor.game_event",
-      "title": "Game Event Minecraft Memory Sensor",
-      "dataType": "object"
-    },
-    {
-      "id": "minecraft:memory_sensor.in_range_of_entity",
-      "title": "In Range Of Entity Minecraft Memory Sensor",
-      "description": "Dynamic value",
+      "id": "minecraft:immovable",
+      "title": "Minecraft Immovable",
       "dataType": "object"
     },
     {
@@ -2875,5 +2857,5 @@
   ],
   "description": "Registry of all available entity components that define mob capabilities. Components cover health, movement, combat, AI goals, interactions, physics, sensing, and rendering. Entities combine components to create unique creatures—adding minecraft:health for durability, minecraft:behavior.melee_attack for combat, or minecraft:rideable for mounts.",
   "title": "Entity Component Definitions",
-  "dataVersion": "1.26.70"
+  "dataVersion": "1.27.0"
 }

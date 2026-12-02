@@ -1,0 +1,36 @@
+{
+  "id": "StudioBridgeSessionOpenResult",
+  "fields": [
+    {
+      "id": "contentType",
+      "title": "ContentType",
+      "dataType": "object",
+      "isRequired": true
+    },
+    {
+      "id": "contentVersion",
+      "title": "ContentVersion",
+      "dataType": "object",
+      "isRequired": true
+    },
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    },
+    {
+      "id": "expiresAt",
+      "title": "ExpiresAt",
+      "dataType": "string",
+      "isRequired": true
+    },
+    {
+      "id": "state",
+      "title": "State",
+      "dataType": "object",
+      "isRequired": true
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSessionOpenResult"
+}

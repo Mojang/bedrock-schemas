@@ -11,13 +11,6 @@
  * 
  * minecraft:behavior.float Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.float": {
-  "priority": 7
-}
-
-
 Bat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json
 
 "minecraft:behavior.float": {
@@ -60,8 +53,6 @@ export default interface MinecraftBehaviorFloat {
    * goal.
    * 
    * Sample Values:
-   * Allay: 7
-   *
    * Cave Spider: 1
    *
    */

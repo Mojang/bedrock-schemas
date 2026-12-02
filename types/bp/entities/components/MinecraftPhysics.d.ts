@@ -11,13 +11,6 @@
  * 
  * minecraft:physics Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:physics": {
-  "has_gravity": false
-}
-
-
 Area Effect Cloud - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/area_effect_cloud.json
 
 "minecraft:physics": {

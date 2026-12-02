@@ -47,34 +47,13 @@
       "description": "Event(s) to run when this mob throws items.",
       "dataType": "objectArray",
       "defaultValue": [],
-      "subFormId": "entity/actordefinitiontrigger",
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-            "content": [
-              {
-                "event": "pickup_item_delay",
-                "target": "self"
-              }
-            ]
-          }
-        ]
-      }
+      "subFormId": "entity/actordefinitiontrigger"
     },
     {
       "id": "priority",
       "title": "Priority",
       "dataType": "int",
       "defaultValue": 0,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-            "content": 3
-          }
-        ]
-      },
       "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal."
     },
     {
@@ -89,15 +68,7 @@
       "title": "Run Speed",
       "description": "Sets the entity's speed when running toward the block.",
       "dataType": "float",
-      "defaultValue": 1,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-            "content": 8
-          }
-        ]
-      }
+      "defaultValue": 1
     },
     {
       "id": "throw_force",
@@ -2418,15 +2389,7 @@
           "title": "Wind charge.burst"
         }
       ],
-      "mustMatchChoices": true,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-            "content": "item_thrown"
-          }
-        ]
-      }
+      "mustMatchChoices": true
     },
     {
       "id": "vertical_throw_mul",
@@ -2438,24 +2401,7 @@
   ],
   "description": "The entity will attempt to toss the items from its inventory to a nearby recently played noteblock.",
   "title": "Entity Go And Give Items To Noteblock Behavior",
-  "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_noteblock/",
-        "content": {
-          "on_item_throw": [
-            {
-              "event": "pickup_item_delay",
-              "target": "self"
-            }
-          ],
-          "priority": 3,
-          "run_speed": 8,
-          "throw_sound": "item_thrown"
-        }
-      }
-    ]
-  },
+  "samples": {},
   "id": "minecraft:behavior.go_and_give_items_to_noteblock",
   "dataVersion": "1.26.20"
 }

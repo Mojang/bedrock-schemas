@@ -6,7 +6,7 @@
   "properties": {
     "height": {
       "title": "Height",
-      "description": "Height of the collision box in blocks. A negative value will be assumed to be 0.\n\nSample values:\n• allay: 0.6\n• armor_stand: 1.975\n• arrow: 0.25",
+      "description": "Height of the collision box in blocks. A negative value will be assumed to be 0.\n\nSample values:\n• armor_stand: 1.975\n• arrow: 0.25\n• bat: 0.9",
       "type": "number",
       "minimum": -100000000,
       "maximum": 100000000,
@@ -14,7 +14,7 @@
     },
     "width": {
       "title": "Width",
-      "description": "Width and Depth of the collision box in blocks. A negative value will be assumed to be 0.\n\nSample values:\n• allay: 0.35\n• armor_stand: 0.5\n• arrow: 0.25",
+      "description": "Width and Depth of the collision box in blocks. A negative value will be assumed to be 0.\n\nSample values:\n• armor_stand: 0.5\n• arrow: 0.25\n• boat: 1.4",
       "type": "number",
       "minimum": -100000000,
       "maximum": 100000000,

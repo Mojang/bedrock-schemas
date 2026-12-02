@@ -11,16 +11,6 @@
  * 
  * minecraft:type_family Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:type_family": {
-  "family": [
-    "allay",
-    "mob"
-  ]
-}
-
-
 Armor Stand - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json
 
 "minecraft:type_family": {
@@ -62,6 +52,16 @@ Blaze - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/ent
   ]
 }
 
+
+Boat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json
+
+"minecraft:type_family": {
+  "family": [
+    "boat",
+    "inanimate"
+  ]
+}
+
  */
 
 import * as jsoncommon from '../../../common';
@@ -82,11 +82,11 @@ export default interface MinecraftTypeFamily {
    * rest of the Minecraft world reacts to them.
    * 
    * Sample Values:
-   * Allay: ["allay","mob"]
-   *
    * Armor Stand: ["armor_stand","inanimate","mob"]
    *
    * Arrow: ["projectile","arrow"]
+   *
+   * Bat: ["bat","mob"]
    *
    */
   family?: string[];

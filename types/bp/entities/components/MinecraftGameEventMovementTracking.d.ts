@@ -11,7 +11,7 @@
  * 
  * minecraft:game_event_movement_tracking Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
+Bat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json
 
 "minecraft:game_event_movement_tracking": {
   "emit_flap": true
@@ -37,7 +37,7 @@ export default interface MinecraftGameEventMovementTracking {
    * moves through air.
    * 
    * Sample Values:
-   * Allay: true
+   * Bat: true
    *
    *
    */

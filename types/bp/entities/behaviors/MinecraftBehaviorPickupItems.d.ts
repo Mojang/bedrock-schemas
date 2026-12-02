@@ -11,21 +11,6 @@
  * 
  * minecraft:behavior.pickup_items Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.pickup_items": {
-  "can_pickup_any_item": false,
-  "search_height": 32,
-  "priority": 2,
-  "goal_radius": 2.2,
-  "can_pickup_to_hand_or_equipment": false,
-  "max_dist": 32,
-  "pickup_based_on_chance": false,
-  "pickup_same_items_as_in_hand": true,
-  "speed_multiplier": 6
-}
-
-
 Bogged - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bogged.json
 
 "minecraft:behavior.pickup_items": {
@@ -137,8 +122,6 @@ export default interface MinecraftBehaviorPickupItems {
    * and forth trying to reach a specific spot
    * 
    * Sample Values:
-   * Allay: 2.2
-   *
    * Bogged: 2
    *
    *
@@ -150,8 +133,6 @@ export default interface MinecraftBehaviorPickupItems {
    * Maximum distance this mob will look for items to pick up
    * 
    * Sample Values:
-   * Allay: 32
-   *
    * Bogged: 3
    *
    *
@@ -187,10 +168,6 @@ export default interface MinecraftBehaviorPickupItems {
    * @remarks
    * If true, the mob will only pick up items that match what it is
    * already holding.
-   * 
-   * Sample Values:
-   * Allay: true
-   *
    */
   pickup_same_items_as_in_hand?: boolean;
 
@@ -201,11 +178,11 @@ export default interface MinecraftBehaviorPickupItems {
    * goal.
    * 
    * Sample Values:
-   * Allay: 2
-   *
    * Bogged: 5
    *
    * Drowned: 6
+   *
+   *
    *
    */
   priority?: number;
@@ -213,10 +190,6 @@ export default interface MinecraftBehaviorPickupItems {
   /**
    * @remarks
    * Height in blocks the mob will search for items
-   * 
-   * Sample Values:
-   * Allay: 32
-   *
    */
   search_height?: number;
 
@@ -225,8 +198,6 @@ export default interface MinecraftBehaviorPickupItems {
    * Movement speed multiplier of the mob when using this AI Goal
    * 
    * Sample Values:
-   * Allay: 6
-   *
    * Bogged: 1
    *
    *

@@ -99,6 +99,20 @@ export default interface MinecraftBehaviorRandomLookAroundAndSit {
    */
   random_look_around_cooldown?: number;
 
+  /**
+   * @remarks
+   * The maximum speed, in degrees per second, at which the mob turns
+   * its head left or right (yaw) toward the random direction.
+   */
+  turn_speed_horizontal?: number;
+
+  /**
+   * @remarks
+   * The maximum speed, in degrees per second, at which the mob turns
+   * its head up or down (pitch) toward the random direction.
+   */
+  turn_speed_vertical?: number;
+
 }
 
 

@@ -11,7 +11,7 @@
  * 
  * minecraft:jump.static Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
+Bat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json
 
 "minecraft:jump.static": {}
 

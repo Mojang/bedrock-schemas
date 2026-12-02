@@ -18,7 +18,7 @@
     },
     "hover_height": {
       "title": "Hover Height",
-      "description": "The height above the surface which the mob will try to maintain\n\nSample values:\n• allay: [1,4]",
+      "description": "The height above the surface which the mob will try to maintain",
       "anyOf": [
         {
           "type": "integer"
@@ -38,13 +38,13 @@
     },
     "interval": {
       "title": "Interval",
-      "description": "A random value to determine when to randomly move somewhere. This has a 1/interval chance to choose this goal\n\nSample values:\n• allay: 1",
+      "description": "A random value to determine when to randomly move somewhere. This has a 1/interval chance to choose this goal",
       "type": "integer",
       "default": 120
     },
     "priority": {
       "title": "Priority",
-      "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.\n\nSample values:\n• allay: 9",
+      "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.",
       "type": "integer",
       "default": 0
     },
@@ -56,19 +56,19 @@
     },
     "xz_dist": {
       "title": "Xz Dist",
-      "description": "Distance in blocks on ground that the mob will look for a new spot to move to. Must be at least 1\n\nSample values:\n• allay: 8",
+      "description": "Distance in blocks on ground that the mob will look for a new spot to move to. Must be at least 1",
       "type": "integer",
       "default": 10
     },
     "y_dist": {
       "title": "y Dist",
-      "description": "Distance in blocks that the mob will look up or down for a new spot to move to. Must be at least 1\n\nSample values:\n• allay: 8",
+      "description": "Distance in blocks that the mob will look up or down for a new spot to move to. Must be at least 1",
       "type": "integer",
       "default": 7
     },
     "y_offset": {
       "title": "y Offset",
-      "description": "Height in blocks to add to the selected target position\n\nSample values:\n• allay: -1",
+      "description": "Height in blocks to add to the selected target position",
       "type": "number",
       "default": 0
     }

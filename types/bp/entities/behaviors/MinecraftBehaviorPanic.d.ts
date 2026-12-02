@@ -11,14 +11,6 @@
  * 
  * minecraft:behavior.panic Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.panic": {
-  "priority": 1,
-  "speed_multiplier": 2
-}
-
-
 Chicken - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/chicken.json
 
 "minecraft:behavior.panic": {
@@ -32,6 +24,22 @@ Cow - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entit
 "minecraft:behavior.panic": {
   "priority": 1,
   "speed_multiplier": 1.25
+}
+
+
+Frog - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/frog.json
+
+"minecraft:behavior.panic": {
+  "priority": 1,
+  "speed_multiplier": 2
+}
+
+
+Goat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/goat.json
+
+"minecraft:behavior.panic": {
+  "priority": 1,
+  "speed_multiplier": 1
 }
 
  */
@@ -88,7 +96,7 @@ export default interface MinecraftBehaviorPanic {
    * goal.
    * 
    * Sample Values:
-   * Allay: 1
+   * Chicken: 1
    *
    *
    */
@@ -106,11 +114,12 @@ export default interface MinecraftBehaviorPanic {
    * Movement speed multiplier when using this goal.
    * 
    * Sample Values:
-   * Allay: 2
-   *
    * Chicken: 1.5
    *
    * Cow: 1.25
+   *
+   *
+   * Frog: 2
    *
    */
   speed_multiplier?: number;

@@ -21,7 +21,7 @@ Pig - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entit
 {
   "test": "has_equipment",
   "subject": "other",
-  "domain": "hand",
+  "domain": "interaction_hand",
   "value": "saddle"
 }
 
@@ -29,7 +29,7 @@ Pig - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entit
 {
   "test": "has_equipment",
   "subject": "other",
-  "domain": "hand",
+  "domain": "interaction_hand",
   "value": "shears"
 }
 
@@ -49,7 +49,7 @@ export default interface HasEquipment {
    * The equipment location to test.
    * 
    * Sample Values:
-   * Pig: "hand"
+   * Pig: "interaction_hand"
    *
    */
   domain?: string;

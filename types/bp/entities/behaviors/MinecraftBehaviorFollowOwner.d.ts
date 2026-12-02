@@ -11,18 +11,6 @@
  * 
  * minecraft:behavior.follow_owner Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.follow_owner": {
-  "can_teleport": false,
-  "priority": 6,
-  "ignore_vibration": false,
-  "speed_multiplier": 8,
-  "start_distance": 16,
-  "stop_distance": 4
-}
-
-
 Parrot - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/parrot.json
 
 "minecraft:behavior.follow_owner": {
@@ -85,8 +73,6 @@ export default interface MinecraftBehaviorFollowOwner {
    * goal.
    * 
    * Sample Values:
-   * Allay: 6
-   *
    * Parrot: 3
    *
    */
@@ -97,8 +83,6 @@ export default interface MinecraftBehaviorFollowOwner {
    * Movement speed multiplier of the mob when using this AI Goal
    * 
    * Sample Values:
-   * Allay: 8
-   *
    * Parrot: 1
    *
    */
@@ -110,8 +94,6 @@ export default interface MinecraftBehaviorFollowOwner {
    * following it.
    * 
    * Sample Values:
-   * Allay: 16
-   *
    * Parrot: 5
    *
    */
@@ -122,8 +104,6 @@ export default interface MinecraftBehaviorFollowOwner {
    * The distance at which the mob will stop following its owner.
    * 
    * Sample Values:
-   * Allay: 4
-   *
    * Parrot: 1
    *
    */

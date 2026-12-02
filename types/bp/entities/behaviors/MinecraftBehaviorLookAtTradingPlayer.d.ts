@@ -52,15 +52,15 @@ export default interface MinecraftBehaviorLookAtTradingPlayer {
 
   /**
    * @remarks
-   * The angle in degrees that the mob can see rotated on the Y-axis
-   * (left-right).
+   * The horizontal (left-right) angle of view, in degrees, within which
+   * the mob can see a target.
    */
   angle_of_view_horizontal?: number;
 
   /**
    * @remarks
-   * The angle in degrees that the mob can see rotated on the X-axis
-   * (up-down).
+   * The vertical (up-down) angle of view, in degrees, within which the
+   * mob can see a target.
    */
   angle_of_view_vertical?: number;
 
@@ -68,14 +68,15 @@ export default interface MinecraftBehaviorLookAtTradingPlayer {
 
   /**
    * @remarks
-   * The distance in blocks from which the entity will look at the
-   * nearest entity.
+   * The maximum distance, in blocks, at which the mob will look at
+   * the nearest entity matching the filters.
    */
   look_distance?: number;
 
   /**
    * @remarks
-   * Time range to look at the nearest entity.
+   * The range of time, in seconds, that the mob keeps looking at
+   * the nearest entity matching the filters.
    */
   look_time?: MinecraftBehaviorLookAtTradingPlayerLookTime;
 
@@ -97,10 +98,24 @@ export default interface MinecraftBehaviorLookAtTradingPlayer {
 
   /**
    * @remarks
-   * The probability of looking at the target. A value of 1.00 is
-   * 100%.
+   * The probability, from 0.0 to 1.0, that the mob starts looking at
+   * a target. A value of 1.0 is 100%.
    */
   probability?: number;
+
+  /**
+   * @remarks
+   * The maximum speed, in degrees per second, at which the mob turns
+   * its head left or right (yaw) toward the target.
+   */
+  turn_speed_horizontal?: number;
+
+  /**
+   * @remarks
+   * The maximum speed, in degrees per second, at which the mob turns
+   * its head up or down (pitch) toward the target.
+   */
+  turn_speed_vertical?: number;
 
 }
 

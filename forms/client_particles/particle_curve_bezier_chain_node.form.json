@@ -1,0 +1,38 @@
+{
+  "id": "particle_curve_bezier_chain node",
+  "fields": [
+    {
+      "id": "left_slope",
+      "title": "Left Slope",
+      "dataType": "float"
+    },
+    {
+      "id": "left_value",
+      "title": "Left Value",
+      "dataType": "float"
+    },
+    {
+      "id": "right_slope",
+      "title": "Right Slope",
+      "dataType": "float"
+    },
+    {
+      "id": "right_value",
+      "title": "Right Value",
+      "dataType": "float"
+    },
+    {
+      "id": "slope",
+      "title": "Slope",
+      "dataType": "float"
+    },
+    {
+      "id": "value",
+      "title": "Value",
+      "dataType": "float"
+    }
+  ],
+  "description": "Requires `value` or both `left_value`/`right_value`, and `slope` or both `left_slope`/`right_slope`; combined fields take precedence.",
+  "title": "Client Particles Particle Curve Bezier Chain Node",
+  "dataVersion": "1.27.0"
+}

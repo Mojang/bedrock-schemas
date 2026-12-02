@@ -1,0 +1,24 @@
+{
+  "id": "StudioBridgeSessionStateChangeParams",
+  "fields": [
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    },
+    {
+      "id": "reason",
+      "title": "Reason",
+      "dataType": "string",
+      "isRequired": true
+    },
+    {
+      "id": "state",
+      "title": "State",
+      "dataType": "object",
+      "isRequired": true
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSessionStateChangeParams"
+}

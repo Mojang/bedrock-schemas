@@ -756,10 +756,15 @@ export interface ParticleEffectCurves {
 
   input: { [key: string]: string };
 
-  nodes: { [key: string]: string };
+  nodes: object;
 
-  type: string;
+  type: ParticleEffectCurvesType;
 
+}
+
+
+export enum ParticleEffectCurvesType {
+  linear = `linear`
 }
 
 

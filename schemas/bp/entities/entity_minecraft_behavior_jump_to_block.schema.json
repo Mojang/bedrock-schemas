@@ -18,7 +18,7 @@
     },
     "cooldown_range": {
       "title": "Cooldown Range",
-      "description": "Minimum and maximum cooldown time-range (positive, in seconds) between each attempted jump.\n\nSample values:\n• frog: {\"min\":5,\"max\":7}\n• goat: [30,60]",
+      "description": "Minimum and maximum cooldown time-range (positive, in seconds) between each attempted jump.\n\nSample values:\n• frog: {\"min\":5,\"max\":7}\n• goat: {\"min\":30,\"max\":60}",
       "anyOf": [
         {
           "type": "number"

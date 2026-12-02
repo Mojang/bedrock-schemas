@@ -1,0 +1,30 @@
+{
+  "id": "StudioBridgeSessionSubmitParams",
+  "fields": [
+    {
+      "id": "contentType",
+      "title": "ContentType",
+      "dataType": "object",
+      "isRequired": true
+    },
+    {
+      "id": "contentVersion",
+      "title": "ContentVersion",
+      "dataType": "object",
+      "isRequired": true
+    },
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    },
+    {
+      "id": "snapshot",
+      "title": "Snapshot",
+      "dataType": "object",
+      "isRequired": true
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSessionSubmitParams"
+}

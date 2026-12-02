@@ -26,8 +26,13 @@ export default interface ParticleCurveBezierChain {
 
   input: { [key: string]: string };
 
-  nodes: object;
+  nodes: object[];
 
-  type: string;
+  type: ParticleCurveBezierChainType;
 
+}
+
+
+export enum ParticleCurveBezierChainType {
+  bezierChain = `bezier_chain`
 }

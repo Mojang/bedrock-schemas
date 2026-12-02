@@ -70,7 +70,7 @@
         }
       ],
       "title": "Seats",
-      "description": "The list of positions and number of riders for each position for entities riding this entity.\n\nSample values:\n• chicken: {\"position\":[0,0.48,0]}\n• cow: {\"position\":[0,1,0]}\n• cow: {\"position\":[0,1.15,0]}"
+      "description": "The list of positions and number of riders for each position for entities riding this entity.\n\nSample values:\n• chicken: {\"position\":[0,0.48,0]}\n• cow: [{\"position\":[0,1,0]}]\n• cow: [{\"position\":[0,1.15,0]}]"
     },
     "family_types": {
       "title": "Family Types",

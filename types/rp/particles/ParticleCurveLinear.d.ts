@@ -28,8 +28,13 @@ export default interface ParticleCurveLinear {
 
   input: { [key: string]: string };
 
-  nodes: { [key: string]: string };
+  nodes: object;
 
-  type: string;
+  type: ParticleCurveLinearType;
 
+}
+
+
+export enum ParticleCurveLinearType {
+  linear = `linear`
 }

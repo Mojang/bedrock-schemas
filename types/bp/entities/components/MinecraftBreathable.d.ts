@@ -11,14 +11,6 @@
  * 
  * minecraft:breathable Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:breathable": {
-  "suffocateTime": 0,
-  "totalSupply": 15
-}
-
-
 Bat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json
 
 "minecraft:breathable": {
@@ -33,6 +25,14 @@ Bogged - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/en
   "breathes_water": true,
   "suffocate_time": 0,
   "total_supply": 15
+}
+
+
+Chicken - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/chicken.json
+
+"minecraft:breathable": {
+  "total_supply": 15,
+  "suffocate_time": 0
 }
 
  */
@@ -114,8 +114,6 @@ export default interface MinecraftBreathable {
    */
   suffocate_time?: number;
 
-  suffocateTime?: number;
-
   /**
    * @remarks
    * Time in seconds the entity can hold its breath.
@@ -126,14 +124,5 @@ export default interface MinecraftBreathable {
    *
    */
   total_supply?: number;
-
-  /**
-   * @remarks
-   * 
-   * Sample Values:
-   * Allay: 15
-   *
-   */
-  totalSupply?: number;
 
 }

@@ -1016,7 +1016,9 @@
               "min": 2
             },
             "priority": 0,
-            "probability": 0.019999999552965164
+            "probability": 0.019999999552965164,
+            "turn_speed_horizontal": 200,
+            "turn_speed_vertical": 800
           }
         }
       ]
@@ -1040,6 +1042,8 @@
             },
             "priority": 0,
             "probability": 0.019999999552965164,
+            "turn_speed_horizontal": 200,
+            "turn_speed_vertical": 800,
             "target_distance": 0,
             "min_look_time": 0,
             "max_look_time": 0
@@ -1065,7 +1069,9 @@
               "min": 2
             },
             "priority": 0,
-            "probability": 0.019999999552965164
+            "probability": 0.019999999552965164,
+            "turn_speed_horizontal": 200,
+            "turn_speed_vertical": 800
           }
         }
       ]
@@ -1088,7 +1094,9 @@
               "min": 2
             },
             "priority": 0,
-            "probability": 0.019999999552965164
+            "probability": 0.019999999552965164,
+            "turn_speed_horizontal": 200,
+            "turn_speed_vertical": 800
           }
         }
       ]
@@ -1739,7 +1747,9 @@
             "max_angle_of_view_horizontal": 180,
             "min_angle_of_view_horizontal": -180,
             "priority": 0,
-            "probability": 0.019999999552965164
+            "probability": 0.019999999552965164,
+            "turn_speed_horizontal": 3600,
+            "turn_speed_vertical": 3600
           }
         }
       ]
@@ -1764,7 +1774,9 @@
             "min_look_time": 20,
             "priority": 0,
             "probability": 0.019999999552965164,
-            "random_look_around_cooldown": 0
+            "random_look_around_cooldown": 0,
+            "turn_speed_horizontal": 3600,
+            "turn_speed_vertical": 3600
           }
         }
       ]
@@ -2256,16 +2268,19 @@
     },
     "minecraft:behavior.summon_entity": {
       "title": "Summon Entity Minecraft Behavior",
-      "description": "Allows the mob to attack the player by summoning other entities.",
+      "description": "Allows a mob to select and perform a weighted sequence of entity summons.",
       "$ref": "./entity_minecraft_behavior_summon_entity.schema.json",
       "defaultSnippets": [
         {
           "label": "Entity Summon Entity Behavior",
-          "description": "Allows the mob to attack the player by summoning other entities.",
+          "description": "Allows a mob to select and perform a weighted sequence of entity summons.",
           "body": {
             "summon_choices": [],
             "control_flags": [],
-            "priority": 0
+            "look_at_target": true,
+            "priority": 0,
+            "require_target_to_continue": true,
+            "require_target_to_start": true
           }
         }
       ]
@@ -2520,9 +2535,7 @@
             "breathes_water": false,
             "generates_bubbles": true,
             "inhale_time": 0,
-            "can_dehydrate": false,
-            "suffocateTime": 0,
-            "totalSupply": 0
+            "can_dehydrate": false
           }
         }
       ]
@@ -7703,20 +7716,8 @@
       "description": "Defines whether an entity should take increased damage from freezing.",
       "type": "object"
     },
-    "minecraft:memory_behavior.flee_threat": {
-      "title": "Flee Threat Minecraft Memory Behavior",
-      "type": "object"
-    },
-    "minecraft:memory_behavior.follow_target": {
-      "title": "Follow Target Minecraft Memory Behavior",
-      "type": "object"
-    },
-    "minecraft:memory_sensor.game_event": {
-      "title": "Game Event Minecraft Memory Sensor",
-      "type": "object"
-    },
-    "minecraft:memory_sensor.in_range_of_entity": {
-      "title": "In Range Of Entity Minecraft Memory Sensor",
+    "minecraft:immovable": {
+      "title": "Minecraft Immovable",
       "type": "object"
     },
     "minecraft:not_pickable_from_inside": {

@@ -1,0 +1,18 @@
+{
+  "id": "StudioBridgeSessionCloseResult",
+  "fields": [
+    {
+      "id": "closed",
+      "title": "Closed",
+      "dataType": "boolean",
+      "isRequired": true
+    },
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSessionCloseResult"
+}

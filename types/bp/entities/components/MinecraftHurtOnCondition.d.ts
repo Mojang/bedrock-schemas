@@ -11,22 +11,6 @@
  * 
  * minecraft:hurt_on_condition Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:hurt_on_condition": {
-  "damage_conditions": [
-    {
-      "cause": "lava",
-      "damage_per_tick": 4,
-      "filters": {
-        "subject": "self",
-        "test": "in_lava"
-      }
-    }
-  ]
-}
-
-
 Armor Stand - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json
 
 "minecraft:hurt_on_condition": {
@@ -74,6 +58,22 @@ Blaze - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/ent
   ]
 }
 
+
+Boat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json
+
+"minecraft:hurt_on_condition": {
+  "damage_conditions": [
+    {
+      "cause": "lava",
+      "damage_per_tick": 4,
+      "filters": {
+        "subject": "self",
+        "test": "in_lava"
+      }
+    }
+  ]
+}
+
  */
 
 import * as jsoncommon from '../../../common';
@@ -91,9 +91,9 @@ export default interface MinecraftHurtOnCondition {
    * entity.
    * 
    * Sample Values:
-   * Allay: [{"cause":"lava","damage_per_tick":4,"filters":{"subject":"self","test":"in_lava"}}]
-   *
    * Armor Stand: [{"cause":"lava","damage_per_tick":4,"filters":{"operator":"==","test":"in_lava","subject":"self","value":true}}]
+   *
+   * Arrow: [{"cause":"lava","damage_per_tick":4,"filters":{"test":"in_lava"}}]
    *
    */
   damage_conditions?: MinecraftHurtOnConditionDamageConditions[];

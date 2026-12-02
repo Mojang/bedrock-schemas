@@ -467,6 +467,7 @@ export { default as IsMarkVariant } from './entities/filters/IsMarkVariant';
 export { default as IsMissingHealth } from './entities/filters/IsMissingHealth';
 export { default as IsMoving } from './entities/filters/IsMoving';
 export { default as IsNavigating } from './entities/filters/IsNavigating';
+export { default as IsOwnedBySelf } from './entities/filters/IsOwnedBySelf';
 export { default as IsOwner } from './entities/filters/IsOwner';
 export { default as IsPanicking } from './entities/filters/IsPanicking';
 export { default as IsPersistent } from './entities/filters/IsPersistent';

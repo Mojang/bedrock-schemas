@@ -68,6 +68,7 @@ export { default as IsMarkVariant } from './IsMarkVariant';
 export { default as IsMissingHealth } from './IsMissingHealth';
 export { default as IsMoving } from './IsMoving';
 export { default as IsNavigating } from './IsNavigating';
+export { default as IsOwnedBySelf } from './IsOwnedBySelf';
 export { default as IsOwner } from './IsOwner';
 export { default as IsPanicking } from './IsPanicking';
 export { default as IsPersistent } from './IsPersistent';

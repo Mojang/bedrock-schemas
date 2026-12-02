@@ -11,13 +11,6 @@
  * 
  * minecraft:follow_range Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:follow_range": {
-  "value": 1024
-}
-
-
 Blaze - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/blaze.json
 
 "minecraft:follow_range": {
@@ -71,6 +64,7 @@ export default interface MinecraftFollowRange {
    *
    * Elder Guardian: 16
    *
+   *
    */
   max?: number;
 
@@ -80,11 +74,12 @@ export default interface MinecraftFollowRange {
    * stay within this radius of their target.
    * 
    * Sample Values:
-   * Allay: 1024
-   *
    * Blaze: 48
    *
    * Breeze: 32
+   *
+   *
+   * Elder Guardian: 16
    *
    */
   value?: number;

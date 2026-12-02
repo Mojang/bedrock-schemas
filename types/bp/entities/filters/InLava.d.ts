@@ -15,14 +15,6 @@
  * At Short (using Defaults)..: 
 { "test": "in_lava" }
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-{
-  "subject": "self",
-  "test": "in_lava"
-}
-
-
 Armor Stand - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/armor_stand.json
 
 {
@@ -36,6 +28,14 @@ Armor Stand - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pa
 Arrow - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/arrow.json
 
 {
+  "test": "in_lava"
+}
+
+
+Boat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json
+
+{
+  "subject": "self",
   "test": "in_lava"
 }
 
@@ -67,7 +67,7 @@ export default interface InLava {
    * (Optional) The subject of this filter test.
    * 
    * Sample Values:
-   * Allay: "self"
+   * Armor Stand: "self"
    *
    *
    */
@@ -77,7 +77,7 @@ export default interface InLava {
    * @remarks
    * 
    * Sample Values:
-   * Allay: "in_lava"
+   * Armor Stand: "in_lava"
    *
    *
    */

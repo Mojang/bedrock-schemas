@@ -6,7 +6,7 @@
   "properties": {
     "value": {
       "title": "Value",
-      "description": "Flying speed in blocks per tick.\n\nSample values:\n• allay: 0.1\n• ender_dragon: 0.6",
+      "description": "Flying speed in blocks per tick.\n\nSample values:\n• ender_dragon: 0.6",
       "type": "number",
       "default": 0.02
     }

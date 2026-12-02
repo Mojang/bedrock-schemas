@@ -6,14 +6,14 @@
   "properties": {
     "angle_of_view_horizontal": {
       "title": "Angle Of View Horizontal",
-      "description": "The angle in degrees that the mob can see rotated on the Y-axis (left-right).\n\nSample values:\n• ravager: 45",
+      "description": "The horizontal (left-right) angle of view, in degrees, within which the mob can see a target.\n\nSample values:\n• ravager: 45",
       "type": "integer",
       "maximum": 360,
       "default": 360
     },
     "angle_of_view_vertical": {
       "title": "Angle Of View Vertical",
-      "description": "The angle in degrees that the mob can see rotated on the X-axis (up-down).",
+      "description": "The vertical (up-down) angle of view, in degrees, within which the mob can see a target.",
       "type": "integer",
       "maximum": 360,
       "default": 360
@@ -32,13 +32,13 @@
     },
     "look_distance": {
       "title": "Look Distance",
-      "description": "The distance in blocks from which the entity will look at the nearest entity.\n\nSample values:\n• bogged: 8\n• breeze: 16\n• cave_spider: 6",
+      "description": "The maximum distance, in blocks, at which the mob will look at the nearest entity matching the filters.\n\nSample values:\n• bogged: 8\n• breeze: 16\n• cave_spider: 6",
       "type": "number",
       "default": 8
     },
     "look_time": {
       "title": "Look Time",
-      "description": "Time range to look at the nearest entity.\n\nSample values:\n• zombie_horse: [2,4]\n• campghost: [0,100]",
+      "description": "The range of time, in seconds, that the mob keeps looking at the nearest entity matching the filters.\n\nSample values:\n• zombie_horse: [2,4]\n• campghost: [0,100]",
       "anyOf": [
         {
           "type": "number"
@@ -64,10 +64,24 @@
     },
     "probability": {
       "title": "Probability",
-      "description": "The probability of looking at the target. A value of 1.00 is 100%.\n\nSample values:\n• allay: 0.02\n• elder_guardian: 0.01\n• enderman: 8",
+      "description": "The probability, from 0.0 to 1.0, that the mob starts looking at a target. A value of 1.0 is 100%.\n\nSample values:\n• allay: 0.02\n• elder_guardian: 0.01\n• enderman: 8",
       "type": "number",
       "maximum": 1,
       "default": 0.019999999552965164
+    },
+    "turn_speed_horizontal": {
+      "title": "Turn Speed Horizontal",
+      "description": "The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the target.",
+      "type": "number",
+      "maximum": 3600,
+      "default": 200
+    },
+    "turn_speed_vertical": {
+      "title": "Turn Speed Vertical",
+      "description": "The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the target.",
+      "type": "number",
+      "maximum": 3600,
+      "default": 800
     },
     "target_distance": {
       "title": "Target Distance",

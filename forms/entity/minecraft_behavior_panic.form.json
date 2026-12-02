@@ -2663,13 +2663,13 @@
       "dataType": "int",
       "defaultValue": 0,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
+        "/vanilla/behavior_pack/entities/chicken.json": [
           {
             "path": "/minecraft:entity/components/minecraft:behavior.panic/",
             "content": 1
           }
         ],
-        "/vanilla/behavior_pack/entities/chicken.json": [
+        "/vanilla/behavior_pack/entities/cow.json": [
           {
             "path": "/minecraft:entity/components/minecraft:behavior.panic/",
             "content": 1
@@ -2696,12 +2696,6 @@
       "dataType": "float",
       "defaultValue": 1,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.panic/",
-            "content": 2
-          }
-        ],
         "/vanilla/behavior_pack/entities/chicken.json": [
           {
             "path": "/minecraft:entity/components/minecraft:behavior.panic/",
@@ -2725,6 +2719,12 @@
             "path": "/minecraft:entity/components/minecraft:behavior.panic/",
             "content": 2
           }
+        ],
+        "/vanilla/behavior_pack/entities/goat.json": [
+          {
+            "path": "/minecraft:entity/components/minecraft:behavior.panic/",
+            "content": 1
+          }
         ]
       }
     }
@@ -2732,15 +2732,6 @@
   "description": "Allows a mob to panic when receiving damage, making it run around and away from the damage source that made it enter this state.",
   "title": "Entity Panic Behavior",
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:behavior.panic/",
-        "content": {
-          "priority": 1,
-          "speed_multiplier": 2
-        }
-      }
-    ],
     "/vanilla/behavior_pack/entities/chicken.json": [
       {
         "path": "/minecraft:entity/components/minecraft:behavior.panic/",
@@ -2774,6 +2765,15 @@
         "content": {
           "priority": 1,
           "speed_multiplier": 2
+        }
+      }
+    ],
+    "/vanilla/behavior_pack/entities/goat.json": [
+      {
+        "path": "/minecraft:entity/components/minecraft:behavior.panic/",
+        "content": {
+          "priority": 1,
+          "speed_multiplier": 1
         }
       }
     ]

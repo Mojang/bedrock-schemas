@@ -11,15 +11,6 @@
  * 
  * minecraft:behavior.look_at_player Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.look_at_player": {
-  "priority": 8,
-  "target_distance": 6,
-  "probability": 0.02
-}
-
-
 Bogged - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bogged.json
 
 "minecraft:behavior.look_at_player": {
@@ -41,6 +32,15 @@ Cave Spider - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pa
 "minecraft:behavior.look_at_player": {
   "priority": 7,
   "look_distance": 6,
+  "probability": 0.02
+}
+
+
+Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
+
+"minecraft:behavior.look_at_player": {
+  "priority": 8,
+  "target_distance": 6,
   "probability": 0.02
 }
 
@@ -133,8 +133,8 @@ export default interface MinecraftBehaviorLookAtPlayer {
 
   /**
    * @remarks
-   * The angle in degrees that the mob can see rotated on the Y-axis
-   * (left-right).
+   * The horizontal (left-right) angle of view, in degrees, within which
+   * the mob can see a target.
    * 
    * Sample Values:
    * Ravager: 45
@@ -144,8 +144,8 @@ export default interface MinecraftBehaviorLookAtPlayer {
 
   /**
    * @remarks
-   * The angle in degrees that the mob can see rotated on the X-axis
-   * (up-down).
+   * The vertical (up-down) angle of view, in degrees, within which the
+   * mob can see a target.
    */
   angle_of_view_vertical?: number;
 
@@ -153,8 +153,8 @@ export default interface MinecraftBehaviorLookAtPlayer {
 
   /**
    * @remarks
-   * The distance in blocks from which the entity will look at the
-   * nearest entity.
+   * The maximum distance, in blocks, at which the mob will look at
+   * the nearest entity matching the filters.
    * 
    * Sample Values:
    * Bogged: 8
@@ -168,7 +168,8 @@ export default interface MinecraftBehaviorLookAtPlayer {
 
   /**
    * @remarks
-   * Time range to look at the nearest entity.
+   * The range of time, in seconds, that the mob keeps looking at
+   * the nearest entity matching the filters.
    * 
    * Sample Values:
    * Zombie Horse: [2,4]
@@ -214,8 +215,8 @@ export default interface MinecraftBehaviorLookAtPlayer {
 
   /**
    * @remarks
-   * The probability of looking at the target. A value of 1.00 is
-   * 100%.
+   * The probability, from 0.0 to 1.0, that the mob starts looking at
+   * a target. A value of 1.0 is 100%.
    * 
    * Sample Values:
    * Allay: 0.02
@@ -237,6 +238,20 @@ export default interface MinecraftBehaviorLookAtPlayer {
    *
    */
   target_distance?: number;
+
+  /**
+   * @remarks
+   * The maximum speed, in degrees per second, at which the mob turns
+   * its head left or right (yaw) toward the target.
+   */
+  turn_speed_horizontal?: number;
+
+  /**
+   * @remarks
+   * The maximum speed, in degrees per second, at which the mob turns
+   * its head up or down (pitch) toward the target.
+   */
+  turn_speed_vertical?: number;
 
 }
 

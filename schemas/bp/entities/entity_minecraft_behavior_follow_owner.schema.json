@@ -42,25 +42,25 @@
     },
     "priority": {
       "title": "Priority",
-      "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.\n\nSample values:\n• allay: 6\n• parrot: 3",
+      "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.\n\nSample values:\n• parrot: 3",
       "type": "integer",
       "default": 0
     },
     "speed_multiplier": {
       "title": "Speed Multiplier",
-      "description": "Movement speed multiplier of the mob when using this AI Goal\n\nSample values:\n• allay: 8\n• parrot: 1",
+      "description": "Movement speed multiplier of the mob when using this AI Goal\n\nSample values:\n• parrot: 1",
       "type": "number",
       "default": 1
     },
     "start_distance": {
       "title": "Start Distance",
-      "description": "The minimum distance the mob must be from its owner to start following it.\n\nSample values:\n• allay: 16\n• parrot: 5",
+      "description": "The minimum distance the mob must be from its owner to start following it.\n\nSample values:\n• parrot: 5",
       "type": "number",
       "default": 10
     },
     "stop_distance": {
       "title": "Stop Distance",
-      "description": "The distance at which the mob will stop following its owner.\n\nSample values:\n• allay: 4\n• parrot: 1",
+      "description": "The distance at which the mob will stop following its owner.\n\nSample values:\n• parrot: 1",
       "type": "number",
       "default": 2
     }

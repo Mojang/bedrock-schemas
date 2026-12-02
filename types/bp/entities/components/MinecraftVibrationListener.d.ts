@@ -11,7 +11,7 @@
  * 
  * minecraft:vibration_listener Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
+Warden - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/warden.json
 
 "minecraft:vibration_listener": {}
 
