@@ -1,0 +1,18 @@
+{
+  "id": "StudioBridgeSnapshot",
+  "fields": [
+    {
+      "id": "data",
+      "title": "Data",
+      "dataType": "stringArray",
+      "isRequired": true
+    },
+    {
+      "id": "transferMode",
+      "title": "TransferMode",
+      "dataType": "object",
+      "isRequired": true
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSnapshot"
+}

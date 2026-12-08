@@ -99,14 +99,6 @@
       "title": "Pickup Same Items As In Hand",
       "description": "If true, the mob will only pick up items that match what it is already holding.",
       "dataType": "boolean",
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/component_groups/pickup_item/minecraft:behavior.pickup_items/",
-            "content": true
-          }
-        ]
-      },
       "defaultValue": false
     },
     {
@@ -272,12 +264,6 @@
       "dataType": "float",
       "defaultValue": 0.5,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/component_groups/pickup_item/minecraft:behavior.pickup_items/",
-            "content": 2.2
-          }
-        ],
         "/vanilla/behavior_pack/entities/bogged.json": [
           {
             "path": "/minecraft:entity/components/minecraft:behavior.pickup_items/",
@@ -299,12 +285,6 @@
       "dataType": "int",
       "defaultValue": 1,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/component_groups/pickup_item/minecraft:behavior.pickup_items/",
-            "content": 32
-          }
-        ],
         "/vanilla/behavior_pack/entities/bogged.json": [
           {
             "path": "/minecraft:entity/components/minecraft:behavior.pickup_items/",
@@ -346,12 +326,6 @@
       "dataType": "int",
       "defaultValue": 0,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/component_groups/pickup_item/minecraft:behavior.pickup_items/",
-            "content": 2
-          }
-        ],
         "/vanilla/behavior_pack/entities/bogged.json": [
           {
             "path": "/minecraft:entity/components/minecraft:behavior.pickup_items/",
@@ -384,15 +358,7 @@
       "title": "Search Height",
       "description": "Height in blocks the mob will search for items",
       "dataType": "int",
-      "defaultValue": 1,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/component_groups/pickup_item/minecraft:behavior.pickup_items/",
-            "content": 32
-          }
-        ]
-      }
+      "defaultValue": 1
     },
     {
       "id": "speed_multiplier",
@@ -401,12 +367,6 @@
       "dataType": "float",
       "defaultValue": 1,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/component_groups/pickup_item/minecraft:behavior.pickup_items/",
-            "content": 6
-          }
-        ],
         "/vanilla/behavior_pack/entities/bogged.json": [
           {
             "path": "/minecraft:entity/components/minecraft:behavior.pickup_items/",
@@ -432,22 +392,6 @@
   "description": "Allows the mob to pick up items on the ground.",
   "title": "Entity Pickup Items Behavior",
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/component_groups/pickup_item/minecraft:behavior.pickup_items/",
-        "content": {
-          "can_pickup_any_item": false,
-          "search_height": 32,
-          "priority": 2,
-          "goal_radius": 2.2,
-          "can_pickup_to_hand_or_equipment": false,
-          "max_dist": 32,
-          "pickup_based_on_chance": false,
-          "pickup_same_items_as_in_hand": true,
-          "speed_multiplier": 6
-        }
-      }
-    ],
     "/vanilla/behavior_pack/entities/bogged.json": [
       {
         "path": "/minecraft:entity/components/minecraft:behavior.pickup_items/",
@@ -506,6 +450,24 @@
       }
     ],
     "/vanilla/behavior_pack/entities/skeleton.json": [
+      {
+        "path": "/minecraft:entity/components/minecraft:behavior.pickup_items/",
+        "content": {
+          "can_pickup_any_item": true,
+          "excluded_items": [
+            {
+              "tags": "q.all_tags('minecraft:is_spear')"
+            }
+          ],
+          "pickup_based_on_chance": true,
+          "goal_radius": 2,
+          "priority": 5,
+          "max_dist": 3,
+          "speed_multiplier": 1
+        }
+      }
+    ],
+    "/vanilla/behavior_pack/entities/stray.json": [
       {
         "path": "/minecraft:entity/components/minecraft:behavior.pickup_items/",
         "content": {

@@ -40,34 +40,13 @@
       "description": "Event(s) to run when this mob throws items.",
       "dataType": "objectArray",
       "defaultValue": [],
-      "subFormId": "entity/actordefinitiontrigger",
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_owner/",
-            "content": [
-              {
-                "event": "pickup_item_delay",
-                "target": "self"
-              }
-            ]
-          }
-        ]
-      }
+      "subFormId": "entity/actordefinitiontrigger"
     },
     {
       "id": "priority",
       "title": "Priority",
       "dataType": "int",
       "defaultValue": 0,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_owner/",
-            "content": 4
-          }
-        ]
-      },
       "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal."
     },
     {
@@ -82,15 +61,7 @@
       "title": "Run Speed",
       "description": "Sets the entity's speed when running toward the owner.",
       "dataType": "float",
-      "defaultValue": 1,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_owner/",
-            "content": 8
-          }
-        ]
-      }
+      "defaultValue": 1
     },
     {
       "id": "throw_force",
@@ -1187,8 +1158,8 @@
           "title": "Hurt.screamer"
         },
         {
-          "id": "ice_ball.break",
-          "title": "Ice ball.break"
+          "id": "ice_ball.throw",
+          "title": "Ice ball.throw"
         },
         {
           "id": "icebomb.hit",
@@ -1249,6 +1220,10 @@
         {
           "id": "imitate.evocation_illager",
           "title": "Imitate.evocation illager"
+        },
+        {
+          "id": "imitate.frostbite",
+          "title": "Imitate.frostbite"
         },
         {
           "id": "imitate.ghast",
@@ -1999,6 +1974,10 @@
           "title": "Record.far"
         },
         {
+          "id": "record.flurry",
+          "title": "Record.flurry"
+        },
+        {
           "id": "record.lava_chicken",
           "title": "Record.lava chicken"
         },
@@ -2403,15 +2382,7 @@
           "title": "Wind charge.burst"
         }
       ],
-      "mustMatchChoices": true,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_owner/",
-            "content": "item_thrown"
-          }
-        ]
-      }
+      "mustMatchChoices": true
     },
     {
       "id": "vertical_throw_mul",
@@ -2423,24 +2394,7 @@
   ],
   "description": "The entity will attempt to toss the items from its inventory to its owner.",
   "title": "Entity Go And Give Items To Owner Behavior",
-  "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:behavior.go_and_give_items_to_owner/",
-        "content": {
-          "on_item_throw": [
-            {
-              "event": "pickup_item_delay",
-              "target": "self"
-            }
-          ],
-          "priority": 4,
-          "run_speed": 8,
-          "throw_sound": "item_thrown"
-        }
-      }
-    ]
-  },
+  "samples": {},
   "id": "minecraft:behavior.go_and_give_items_to_owner",
   "dataVersion": "1.26.20"
 }

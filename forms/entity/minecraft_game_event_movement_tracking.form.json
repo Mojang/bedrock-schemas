@@ -20,13 +20,13 @@
       "dataType": "boolean",
       "defaultValue": false,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
+        "/vanilla/behavior_pack/entities/bat.json": [
           {
             "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
             "content": true
           }
         ],
-        "/vanilla/behavior_pack/entities/bat.json": [
+        "/vanilla/behavior_pack/entities/chicken.json": [
           {
             "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
             "content": true
@@ -52,14 +52,6 @@
   "description": "Allows an entity to emit `entityMove`, `swim` and `flap` game events, depending on the block the entity is moving through. It is added by default to every mob. Add it again to override its behavior.",
   "title": "Entity Game Event Movement Tracking",
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
-        "content": {
-          "emit_flap": true
-        }
-      }
-    ],
     "/vanilla/behavior_pack/entities/bat.json": [
       {
         "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
@@ -85,6 +77,14 @@
       }
     ],
     "/vanilla/behavior_pack/entities/parrot.json": [
+      {
+        "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
+        "content": {
+          "emit_flap": true
+        }
+      }
+    ],
+    "/vanilla/behavior_pack/entities/phantom.json": [
       {
         "path": "/minecraft:entity/components/minecraft:game_event_movement_tracking/",
         "content": {

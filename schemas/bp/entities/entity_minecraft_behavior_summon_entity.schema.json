@@ -2,14 +2,14 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
   "title": "Entity Summon Entity Behavior",
-  "description": "Allows the mob to attack the player by summoning other entities.",
+  "description": "Allows a mob to select and perform a weighted sequence of entity summons.",
   "properties": {
     "summon_choices": {
       "title": "Summon Choices",
       "description": "List of spells for the mob to use to summon entities.",
       "type": "array",
       "items": {
-        "$ref": "./entity_summonactorgoaldefinition_spelldata.schema.json"
+        "$ref": "./entity_summonactorgoaldefinition_summonchoice.schema.json"
       }
     },
     "control_flags": {
@@ -24,11 +24,29 @@
         ]
       }
     },
+    "look_at_target": {
+      "title": "Look At Target",
+      "description": "If true, the goal controls the mob's look direction while summoning at a target. Disable this to allow another concurrent goal to control where the mob looks.",
+      "type": "boolean",
+      "default": true
+    },
     "priority": {
       "title": "Priority",
       "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.",
       "type": "integer",
       "default": 0
+    },
+    "require_target_to_continue": {
+      "title": "Require Target To Continue",
+      "description": "If false, a summon sequence that has already started continues after the target is lost, using the target position captured when it started.",
+      "type": "boolean",
+      "default": true
+    },
+    "require_target_to_start": {
+      "title": "Require Target To Start",
+      "description": "If false, a summon can start without a target, using the summoner's position and facing direction in place of the target's; steps anchored on the target are anchored on the summoner instead. A target acquired during that sequence is ignored until the next one.",
+      "type": "boolean",
+      "default": true
     }
   }
 }

@@ -134,6 +134,16 @@ export default interface MinecraftProjectile {
 
   /**
    * @remarks
+   * Duration range, in seconds, for how long the projectile remains
+   * alive. A duration is picked at random from the range when the
+   * projectile spawns. When it elapses, the `on_expire` effects run
+   * and the projectile is removed. If omitted, the projectile never
+   * expires.
+   */
+  lifetime?: MinecraftProjectileLifetime;
+
+  /**
+   * @remarks
    * If `true`, the projectile can channel a lightning bolt when it
    * hits an entity during a thunderstorm.
    */
@@ -161,6 +171,15 @@ export default interface MinecraftProjectile {
    * spawned when fired by the shooter.
    */
   offset?: number[];
+
+  /**
+   * @remarks
+   * Map of effects that run at the projectile's position when its
+   * `lifetime` elapses before the projectile is removed. Each key is
+   * an effect name and its value is that effect's configuration. Requires
+   * `lifetime`.
+   */
+  on_expire?: object;
 
   /**
    * @remarks
@@ -290,6 +309,18 @@ export enum MinecraftProjectileAnchor {
   eyeHeight = `eye_height`,
   middle = `middle`,
   origin = `origin`
+}
+
+
+/**
+ * Legacy FloatRange (FloatRange)
+ */
+export interface MinecraftProjectileLifetime {
+
+  max?: number;
+
+  min?: number;
+
 }
 
 
@@ -985,6 +1016,7 @@ export enum MinecraftProjectileOnHitParticleOnHitParticleType {
   greenflame = `greenflame`,
   heart = `heart`,
   hugeexplosion = `hugeexplosion`,
+  iceballbreak = `iceballbreak`,
   iconcrack = `iconcrack`,
   ink = `ink`,
   largeexplode = `largeexplode`,
@@ -1144,6 +1176,7 @@ export enum MinecraftProjectileOnHitSpawnAoeCloudParticle {
   greenflame = `greenflame`,
   heart = `heart`,
   hugeexplosion = `hugeexplosion`,
+  iceballbreak = `iceballbreak`,
   iconcrack = `iconcrack`,
   ink = `ink`,
   largeexplode = `largeexplode`,

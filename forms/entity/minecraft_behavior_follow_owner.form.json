@@ -68,12 +68,6 @@
       "dataType": "int",
       "defaultValue": 0,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-            "content": 6
-          }
-        ],
         "/vanilla/behavior_pack/entities/parrot.json": [
           {
             "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -90,12 +84,6 @@
       "dataType": "float",
       "defaultValue": 1,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-            "content": 8
-          }
-        ],
         "/vanilla/behavior_pack/entities/parrot.json": [
           {
             "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -111,12 +99,6 @@
       "dataType": "float",
       "defaultValue": 10,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-            "content": 16
-          }
-        ],
         "/vanilla/behavior_pack/entities/parrot.json": [
           {
             "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -132,12 +114,6 @@
       "dataType": "float",
       "defaultValue": 2,
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-            "content": 4
-          }
-        ],
         "/vanilla/behavior_pack/entities/parrot.json": [
           {
             "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",
@@ -151,19 +127,6 @@
   "description": "Allows a mob to follow the player that owns it.",
   "title": "Entity Follow Owner Behavior",
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:behavior.follow_owner/",
-        "content": {
-          "can_teleport": false,
-          "priority": 6,
-          "ignore_vibration": false,
-          "speed_multiplier": 8,
-          "start_distance": 16,
-          "stop_distance": 4
-        }
-      }
-    ],
     "/vanilla/behavior_pack/entities/parrot.json": [
       {
         "path": "/minecraft:entity/component_groups/minecraft:parrot_tame/minecraft:behavior.follow_owner/",

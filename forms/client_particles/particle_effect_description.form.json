@@ -31,5 +31,5 @@
   "description": "The description MUST contain an identifier and basic_render_parameters.",
   "title": "Client Particles Particle Effect Description",
   "id": "particle_effect description",
-  "dataVersion": "1.26.70"
+  "dataVersion": "1.27.0"
 }

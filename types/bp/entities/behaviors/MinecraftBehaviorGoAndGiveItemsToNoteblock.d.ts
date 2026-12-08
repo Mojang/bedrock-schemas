@@ -10,21 +10,6 @@
  * Entity Behaviors Documentation - minecraft:behavior.go_and_give_items_to_noteblock
  * 
  * minecraft:behavior.go_and_give_items_to_noteblock Samples
-
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.go_and_give_items_to_noteblock": {
-  "on_item_throw": [
-    {
-      "event": "pickup_item_delay",
-      "target": "self"
-    }
-  ],
-  "priority": 3,
-  "run_speed": 8,
-  "throw_sound": "item_thrown"
-}
-
  */
 
 import * as jsoncommon from '../../../common';
@@ -49,10 +34,6 @@ export default interface MinecraftBehaviorGoAndGiveItemsToNoteblock {
   /**
    * @remarks
    * Event(s) to run when this mob throws items.
-   * 
-   * Sample Values:
-   * Allay: [{"event":"pickup_item_delay","target":"self"}]
-   *
    */
   on_item_throw?: MinecraftBehaviorGoAndGiveItemsToNoteblockOnItemThrow[];
 
@@ -61,10 +42,6 @@ export default interface MinecraftBehaviorGoAndGiveItemsToNoteblock {
    * As priority approaches 0, the priority is increased. The higher the
    * priority, the sooner this behavior will be executed as a 
    * goal.
-   * 
-   * Sample Values:
-   * Allay: 3
-   *
    */
   priority?: number;
 
@@ -78,10 +55,6 @@ export default interface MinecraftBehaviorGoAndGiveItemsToNoteblock {
   /**
    * @remarks
    * Sets the entity's speed when running toward the block.
-   * 
-   * Sample Values:
-   * Allay: 8
-   *
    */
   run_speed?: number;
 
@@ -94,10 +67,6 @@ export default interface MinecraftBehaviorGoAndGiveItemsToNoteblock {
   /**
    * @remarks
    * Sound to play when this mob throws an item.
-   * 
-   * Sample Values:
-   * Allay: "item_thrown"
-   *
    */
   throw_sound?: MinecraftBehaviorGoAndGiveItemsToNoteblockThrowSound;
 
@@ -468,7 +437,7 @@ export enum MinecraftBehaviorGoAndGiveItemsToNoteblockThrowSound {
   hurtInWater = `hurt.in.water`,
   hurtReduced = `hurt.reduced`,
   hurtScreamer = `hurt.screamer`,
-  iceBallBreak = `ice_ball.break`,
+  iceBallThrow = `ice_ball.throw`,
   icebombHit = `icebomb.hit`,
   ignite = `ignite`,
   imitateBlaze = `imitate.blaze`,
@@ -484,6 +453,7 @@ export enum MinecraftBehaviorGoAndGiveItemsToNoteblockThrowSound {
   imitateEnderman = `imitate.enderman`,
   imitateEndermite = `imitate.endermite`,
   imitateEvocationIllager = `imitate.evocation_illager`,
+  imitateFrostbite = `imitate.frostbite`,
   imitateGhast = `imitate.ghast`,
   imitateGuardian = `imitate.guardian`,
   imitateHappyGhast = `imitate.happy_ghast`,
@@ -671,6 +641,7 @@ export enum MinecraftBehaviorGoAndGiveItemsToNoteblockThrowSound {
   recordCreator = `record.creator`,
   recordCreatorMusicBox = `record.creator_music_box`,
   recordFar = `record.far`,
+  recordFlurry = `record.flurry`,
   recordLavaChicken = `record.lava_chicken`,
   recordMall = `record.mall`,
   recordMellohi = `record.mellohi`,

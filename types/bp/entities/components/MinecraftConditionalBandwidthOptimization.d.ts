@@ -11,7 +11,7 @@
  * 
  * minecraft:conditional_bandwidth_optimization Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
+Area Effect Cloud - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/area_effect_cloud.json
 
 "minecraft:conditional_bandwidth_optimization": {}
 
@@ -87,16 +87,6 @@ export interface MinecraftConditionalBandwidthOptimizationConditionalValues {
    * optimization.
    */
   max_optimized_distance?: number;
-
-  /**
-   * @remarks
-   * When set to true, smaller motion packets will be sent during drop
-   * packet intervals, resulting in the same amount of packets being
-   * sent as without optimizations but with much less data being sent.
-   * This should be used when actors are travelling very quickly or
-   * teleporting to prevent visual oddities.
-   */
-  use_motion_prediction_hints?: boolean;
 
 }
 

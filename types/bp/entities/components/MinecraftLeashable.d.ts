@@ -11,11 +11,6 @@
  * 
  * minecraft:leashable Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:leashable": {}
-
-
 Boat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json
 
 "minecraft:leashable": {
@@ -41,6 +36,25 @@ Boat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/enti
 Chicken - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/chicken.json
 
 "minecraft:leashable": {
+  "unleash_on_removal": false
+}
+
+
+Cow - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/cow.json
+
+"minecraft:leashable": {}
+
+
+Dolphin - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/dolphin.json
+
+"minecraft:leashable": {
+  "presets": [
+    {
+      "soft_distance": 4,
+      "hard_distance": 6,
+      "max_distance": 10
+    }
+  ],
   "unleash_on_removal": false
 }
 
@@ -113,8 +127,11 @@ export default interface MinecraftLeashable {
   /**
    * @remarks
    * Defines how this entity behaves when leashed to another entity. The
-   * first preset which "filter" conditions are met will be applied; if
-   * none match, a default configuration is used instead.
+   * server selects the first preset whose "filter" conditions are
+   * met when the entity is leashed; if none match, a default
+   * configuration is used instead. The selection is retained until the
+   * entity is unleashed, including when transferring the leash to
+   * another holder.
    * 
    * Sample Values:
    * Boat: [{"filter":{"subject":"other","test":"is_family","value":"happy_ghast"},"rotation_adjustment":90,"spring_type":"quad_dampened"},{"hard_distance":4,"rotation_adjustment":90,"soft_distance":2}]
@@ -142,8 +159,11 @@ export default interface MinecraftLeashable {
 
 /**
  * Defines how this entity behaves when leashed to another entity. The
- * first preset which "filter" conditions are met will be applied; if
- * none match, a default configuration is used instead.
+ * server selects the first preset whose "filter" conditions are
+ * met when the entity is leashed; if none match, a default
+ * configuration is used instead. The selection is retained until the
+ * entity is unleashed, including when transferring the leash to
+ * another holder.
  */
 export interface MinecraftLeashablePresets {
 

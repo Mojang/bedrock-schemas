@@ -50,7 +50,7 @@
     },
     "priority": {
       "title": "Priority",
-      "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.\n\nSample values:\n• allay: 8\n• blaze: 5\n• cave_spider: 7",
+      "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal.\n\nSample values:\n• blaze: 5\n• bogged: 8\n• cave_spider: 7",
       "type": "integer",
       "default": 0
     },
@@ -59,6 +59,20 @@
       "description": "The probability of randomly looking around.",
       "type": "number",
       "default": 0.019999999552965164
+    },
+    "turn_speed_horizontal": {
+      "title": "Turn Speed Horizontal",
+      "description": "The maximum speed, in degrees per second, at which the mob turns its head left or right (yaw) toward the random direction.",
+      "type": "number",
+      "maximum": 3600,
+      "default": 3600
+    },
+    "turn_speed_vertical": {
+      "title": "Turn Speed Vertical",
+      "description": "The maximum speed, in degrees per second, at which the mob turns its head up or down (pitch) toward the random direction.",
+      "type": "number",
+      "maximum": 3600,
+      "default": 3600
     }
   }
 }

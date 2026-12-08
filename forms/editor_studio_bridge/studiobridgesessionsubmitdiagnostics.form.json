@@ -1,0 +1,24 @@
+{
+  "id": "StudioBridgeSessionSubmitDiagnostics",
+  "fields": [
+    {
+      "id": "code",
+      "title": "Code",
+      "dataType": "object",
+      "isRequired": true
+    },
+    {
+      "id": "message",
+      "title": "Message",
+      "dataType": "string",
+      "isRequired": true
+    },
+    {
+      "id": "severity",
+      "title": "Severity",
+      "dataType": "object",
+      "isRequired": true
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSessionSubmitDiagnostics"
+}

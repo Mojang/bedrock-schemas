@@ -1,0 +1,18 @@
+{
+  "id": "StudioBridgeSessionCancelResult",
+  "fields": [
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    },
+    {
+      "id": "state",
+      "title": "State",
+      "dataType": "object",
+      "isRequired": true
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSessionCancelResult"
+}

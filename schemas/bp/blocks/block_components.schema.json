@@ -79,21 +79,25 @@
           "items": {
             "$ref": "./block_bounding_box_data.schema.json"
           },
-          "maxLength": 16,
+          "minLength": 1,
+          "maxLength": 32,
           "x-runtime-constraint-description": "The area covered by all boxes must be within Vec3(0,0,0) to Vec3(16,24,16)"
+        },
+        {
+          "type": "string"
         }
       ],
       "title": "Minecraft Collision Box",
-      "description": "Defines the area of the block that collides with entities. If set to true, default values are used. If set to false, the block's collision with entities is disabled. If this component is omitted, default values are used.",
+      "description": "Defines the area of the block that collides with entities. If set to true, default values are used. If set to false, the block's collision with entities is disabled. If this component is omitted, default values are used.Using a collision shape identifier requires the VoxelShape experiment. The available minecraft namespace shapes are \"minecraft:empty\" or \"minecraft:unit_cube\". Identifiers from a different namespace must start and end with an alphanumeric character.",
       "defaultSnippets": [
         {
           "label": "Minecraft Collision Box: true (enable)",
-          "description": "Defines the area of the block that collides with entities. If set to true, default values are used. If set to false, the block's collision with entities is disabled. If this component is omitted, default values are used.",
+          "description": "Defines the area of the block that collides with entities. If set to true, default values are used. If set to false, the block's collision with entities is disabled. If this component is omitted, default values are used.Using a collision shape identifier requires the VoxelShape experiment. The available minecraft namespace shapes are \"minecraft:empty\" or \"minecraft:unit_cube\". Identifiers from a different namespace must start and end with an alphanumeric character.",
           "body": true
         },
         {
           "label": "Minecraft Collision Box: false (disable)",
-          "description": "Defines the area of the block that collides with entities. If set to true, default values are used. If set to false, the block's collision with entities is disabled. If this component is omitted, default values are used.",
+          "description": "Defines the area of the block that collides with entities. If set to true, default values are used. If set to false, the block's collision with entities is disabled. If this component is omitted, default values are used.Using a collision shape identifier requires the VoxelShape experiment. The available minecraft namespace shapes are \"minecraft:empty\" or \"minecraft:unit_cube\". Identifiers from a different namespace must start and end with an alphanumeric character.",
           "body": false
         }
       ]
@@ -187,9 +191,14 @@
           "type": "boolean"
         },
         {
-          "description": "\n\nProperties:\n• item_specific_speeds = []\n• seconds_to_destroy (float)",
+          "description": "\n\nProperties:\n• base_time_to_destroy (float)\n• item_specific_speeds = []",
           "type": "object",
           "properties": {
+            "base_time_to_destroy": {
+              "title": "Base Time To Destroy",
+              "description": "Sets the number of server simulation ticks it takes to mine the block with base equipment. Greater numbers result in greater mining times. A negative number means the block can't be mined.",
+              "type": "number"
+            },
             "item_specific_speeds": {
               "title": "Item Specific Speeds",
               "description": "Optional array with item specific mining speeds.",
@@ -197,11 +206,6 @@
               "items": {
                 "$ref": "./block_item_specific_speed.schema.json"
               }
-            },
-            "seconds_to_destroy": {
-              "title": "Seconds To Destroy",
-              "description": "Sets the number of seconds it takes to mine the block with base equipment. Greater numbers result in greater mining times. A negative number means the block can't be mined",
-              "type": "number"
             }
           },
           "defaultSnippets": [
@@ -209,8 +213,8 @@
               "label": "Destructible By Mining (object)",
               "description": "Use Destructible By Mining as an object",
               "body": {
-                "item_specific_speeds": [],
-                "seconds_to_destroy": 0
+                "base_time_to_destroy": 0,
+                "item_specific_speeds": []
               }
             }
           ]
@@ -223,8 +227,8 @@
           "label": "Destructible By Mining (object)",
           "description": "Use Destructible By Mining as an object",
           "body": {
-            "item_specific_speeds": [],
-            "seconds_to_destroy": 0
+            "base_time_to_destroy": 0,
+            "item_specific_speeds": []
           }
         },
         {
@@ -318,7 +322,7 @@
             },
             "lava_flammable": {
               "title": "Lava Flammable",
-              "description": "Determines lava fire consideration. \"always\" includes this block when lava attempts to spread fire\"\n\t\t\t\t\t\" (triggered by adjacent block changes), but normal fire-placement rules still apply. \"never\" excludes\"\n\t\t\t\t\t\" this block from that check.",
+              "description": "Determines lava fire consideration. \"always\" includes this block when lava attempts to spread fire\"\n\t\t\t\t\t\" (triggered by adjacent block changes), but normal fire-placement rules still apply. \"never\" excludes\"\n\t\t\t\t\t\" this block from that check. The default is \"never\".",
               "type": "string",
               "enum": [
                 "always",
@@ -507,7 +511,7 @@
     },
     "minecraft:jukebox_playlist_source": {
       "title": "Minecraft Jukebox Playlist Source",
-      "description": "Allows a jukebox directly below this block to use its existing container as a playlist source. This component is an empty object. It does not create a container and has no effect without one. Requires format_version 1.26.60 or later and the Upcoming Creator Features experiment. To enable it conditionally, define it only in the relevant permutations; omitting it from a permutation does not remove it from the base components.",
+      "description": "Allows a jukebox directly below this block to use its existing container as a playlist source. This component is an empty object. It does not create a container and has no effect without one. Requires format_version 1.26.70 or later and the Upcoming Creator Features experiment. To enable it conditionally, define it only in the relevant permutations; omitting it from a permutation does not remove it from the base components.",
       "type": "object"
     },
     "minecraft:leashable": {

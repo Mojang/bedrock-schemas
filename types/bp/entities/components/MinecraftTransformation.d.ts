@@ -11,6 +11,33 @@
  * 
  * minecraft:transformation Samples
 
+Drowned - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/drowned.json
+
+ * At /minecraft:entity/component_groups/minecraft:convert_to_zombie/minecraft:transformation/: 
+"minecraft:transformation": {
+  "delay": {
+    "value": 15
+  },
+  "preserve_equipment": true,
+  "into": "minecraft:zombie<minecraft:as_adult>",
+  "transformation_sound": [
+    "convert_to_zombie"
+  ]
+}
+
+ * At /minecraft:entity/component_groups/minecraft:convert_to_baby_zombie/minecraft:transformation/: 
+"minecraft:transformation": {
+  "delay": {
+    "value": 15
+  },
+  "preserve_equipment": true,
+  "into": "minecraft:zombie<minecraft:as_baby>",
+  "transformation_sound": [
+    "convert_to_zombie"
+  ]
+}
+
+
 Pig - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/pig.json
 
 "minecraft:transformation": {
@@ -54,7 +81,7 @@ export default interface MinecraftTransformation {
    * List of components to add to the entity after the 
    * transformation
    */
-  add?: object;
+  add?: MinecraftTransformationAdd;
 
   /**
    * @remarks
@@ -72,7 +99,7 @@ export default interface MinecraftTransformation {
    *
    *
    */
-  delay?: object;
+  delay?: MinecraftTransformationDelay;
 
   /**
    * @remarks
@@ -145,6 +172,23 @@ export default interface MinecraftTransformation {
    *
    */
   transformation_sound?: string[];
+
+}
+
+
+/**
+ * Entity TransformationAddComponents 
+ * (TransformationAddComponents)
+ * List of components to add to the entity after the
+ * transformation.
+ */
+export interface MinecraftTransformationAdd {
+
+  /**
+   * @remarks
+   * Names of component groups to add
+   */
+  component_groups?: string[];
 
 }
 
@@ -420,7 +464,7 @@ export enum MinecraftTransformationBeginTransformSound {
   hurtInWater = `hurt.in.water`,
   hurtReduced = `hurt.reduced`,
   hurtScreamer = `hurt.screamer`,
-  iceBallBreak = `ice_ball.break`,
+  iceBallThrow = `ice_ball.throw`,
   icebombHit = `icebomb.hit`,
   ignite = `ignite`,
   imitateBlaze = `imitate.blaze`,
@@ -436,6 +480,7 @@ export enum MinecraftTransformationBeginTransformSound {
   imitateEnderman = `imitate.enderman`,
   imitateEndermite = `imitate.endermite`,
   imitateEvocationIllager = `imitate.evocation_illager`,
+  imitateFrostbite = `imitate.frostbite`,
   imitateGhast = `imitate.ghast`,
   imitateGuardian = `imitate.guardian`,
   imitateHappyGhast = `imitate.happy_ghast`,
@@ -623,6 +668,7 @@ export enum MinecraftTransformationBeginTransformSound {
   recordCreator = `record.creator`,
   recordCreatorMusicBox = `record.creator_music_box`,
   recordFar = `record.far`,
+  recordFlurry = `record.flurry`,
   recordLavaChicken = `record.lava_chicken`,
   recordMall = `record.mall`,
   recordMellohi = `record.mellohi`,
@@ -724,6 +770,76 @@ export enum MinecraftTransformationBeginTransformSound {
   water = `water`,
   whine = `whine`,
   windChargeBurst = `wind_charge.burst`
+}
+
+
+/**
+ * Entity TransformationDelay (TransformationDelay)
+ * Defines the properties of the delay for the transformation.
+ */
+export interface MinecraftTransformationDelay {
+
+  /**
+   * @remarks
+   * Chance that the entity will look for nearby blocks that can
+   * speed up the transformation. Value must be between 0.0 and 
+   * 1.0
+   */
+  block_assist_chance?: number;
+
+  /**
+   * @remarks
+   * Chance that, once a block is found, will help speed up the
+   * transformation
+   */
+  block_chance?: number;
+
+  /**
+   * @remarks
+   * Maximum number of blocks the entity will look for to aid in the
+   * transformation. If not defined or set to 0, it will be set to
+   * the block radius
+   */
+  block_max?: number;
+
+  /**
+   * @remarks
+   * Distance in Blocks that the entity will search for blocks that
+   * can help the transformation
+   */
+  block_radius?: number;
+
+  /**
+   * @remarks
+   * List of blocks that can help the transformation of this 
+   * entity
+   */
+  block_types?: string[];
+
+  /**
+   * @remarks
+   * Time in seconds to be added to value to have the maximum random
+   * time range value until the entity transforms (if non-zero then
+   * the time in seconds before the entity transforms will be random
+   * between value+range_min and value+range_max)
+   */
+  range_max?: number;
+
+  /**
+   * @remarks
+   * Time in seconds to be added to value to have the minimum random
+   * time range value until the entity transforms (if non-zero then
+   * the time in seconds before the entity transforms will be random
+   * between value+range_min and value+range_max)
+   */
+  range_min?: number;
+
+  /**
+   * @remarks
+   * Time in seconds before the entity transforms
+   */
+  value?: number;
+
 }
 
 
@@ -998,7 +1114,7 @@ export enum MinecraftTransformationTransformationSound {
   hurtInWater = `hurt.in.water`,
   hurtReduced = `hurt.reduced`,
   hurtScreamer = `hurt.screamer`,
-  iceBallBreak = `ice_ball.break`,
+  iceBallThrow = `ice_ball.throw`,
   icebombHit = `icebomb.hit`,
   ignite = `ignite`,
   imitateBlaze = `imitate.blaze`,
@@ -1014,6 +1130,7 @@ export enum MinecraftTransformationTransformationSound {
   imitateEnderman = `imitate.enderman`,
   imitateEndermite = `imitate.endermite`,
   imitateEvocationIllager = `imitate.evocation_illager`,
+  imitateFrostbite = `imitate.frostbite`,
   imitateGhast = `imitate.ghast`,
   imitateGuardian = `imitate.guardian`,
   imitateHappyGhast = `imitate.happy_ghast`,
@@ -1201,6 +1318,7 @@ export enum MinecraftTransformationTransformationSound {
   recordCreator = `record.creator`,
   recordCreatorMusicBox = `record.creator_music_box`,
   recordFar = `record.far`,
+  recordFlurry = `record.flurry`,
   recordLavaChicken = `record.lava_chicken`,
   recordMall = `record.mall`,
   recordMellohi = `record.mellohi`,

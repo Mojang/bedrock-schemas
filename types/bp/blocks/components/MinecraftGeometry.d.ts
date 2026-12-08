@@ -54,10 +54,10 @@ California Roll - California Roll
 
 "minecraft:geometry": "geometry.sushi
 
-Block Red Shrub - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/blocks/red_shrub.block.json
+Block Chiseled Packed Ice - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/blocks/chiseled_packed_ice.block.json
 
 "minecraft:geometry": {
-  "identifier": "minecraft:geometry.cross"
+  "identifier": "minecraft:geometry.full_block"
 }
 
  */
@@ -137,7 +137,8 @@ export default interface MinecraftGeometry {
    * block.
    * 
    * Sample Values:
-   * Block Red Shrub: "minecraft:geometry.cross"
+   * Block Chiseled Packed Ice: "minecraft:geometry.full_block"
+   *
    *
    */
   identifier?: string;

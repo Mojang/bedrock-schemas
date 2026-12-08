@@ -11,29 +11,21 @@
  * 
  * minecraft:mob_effect_immunity Samples
 
+Bogged - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bogged.json
+
+"minecraft:mob_effect_immunity": {
+  "mob_effects": [
+    "freezing"
+  ]
+}
+
+
 Parched - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/parched.json
 
 "minecraft:mob_effect_immunity": {
   "mob_effects": [
+    "freezing",
     "weakness"
-  ]
-}
-
-
-Silverfish - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/silverfish.json
-
-"minecraft:mob_effect_immunity": {
-  "mob_effects": [
-    "infested"
-  ]
-}
-
-
-Slime - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/slime.json
-
-"minecraft:mob_effect_immunity": {
-  "mob_effects": [
-    "oozing"
   ]
 }
 
@@ -53,11 +45,10 @@ export default interface MinecraftMobEffectImmunity {
    * List of names of effects the entity is immune to.
    * 
    * Sample Values:
-   * Parched: ["weakness"]
+   * Bogged: ["freezing"]
    *
-   * Silverfish: ["infested"]
    *
-   * Slime: ["oozing"]
+   * Parched: ["freezing","weakness"]
    *
    */
   mob_effects?: string[];

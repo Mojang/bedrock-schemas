@@ -51,10 +51,10 @@ Goat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/enti
   "minimum_path_length": 8,
   "minimum_distance": 1,
   "scale_factor": 0.6,
-  "cooldown_range": [
-    30,
-    60
-  ]
+  "cooldown_range": {
+    "min": 30,
+    "max": 60
+  }
 }
 
  */
@@ -81,7 +81,7 @@ export default interface MinecraftBehaviorJumpToBlock {
    * Sample Values:
    * Frog: {"min":5,"max":7}
    *
-   * Goat: [30,60]
+   * Goat: {"min":30,"max":60}
    *
    */
   cooldown_range?: MinecraftBehaviorJumpToBlockCooldownRange;

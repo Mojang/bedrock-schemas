@@ -11,25 +11,6 @@
  * 
  * minecraft:ambient_sound_interval Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:ambient_sound_interval": {
-  "event_name": "ambient",
-  "event_names": [
-    {
-      "condition": "query.is_using_item",
-      "event_name": "ambient.tame"
-    },
-    {
-      "condition": "!query.is_using_item",
-      "event_name": "ambient"
-    }
-  ],
-  "range": 5,
-  "value": 5
-}
-
-
 Breeze - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/breeze.json
 
 "minecraft:ambient_sound_interval": {
@@ -104,7 +85,7 @@ export default interface MinecraftAmbientSoundInterval {
    * Level sound event to be played as the ambient sound.
    * 
    * Sample Values:
-   * Allay: "ambient"
+   * Breeze: "ambient"
    *
    *
    */
@@ -117,9 +98,9 @@ export default interface MinecraftAmbientSoundInterval {
    * evaluate to true, 'event_name' will take precedence.
    * 
    * Sample Values:
-   * Allay: [{"condition":"query.is_using_item","event_name":"ambient.tame"},{"condition":"!query.is_using_item","event_name":"ambient"}]
-   *
    * Breeze: [{"condition":"!query.is_on_ground","event_name":"ambient.in.air"}]
+   *
+   * Chicken: [{"condition":"query.is_baby","event_name":"ambient.baby"}]
    *
    */
   event_names?: MinecraftAmbientSoundIntervalEventNames[];

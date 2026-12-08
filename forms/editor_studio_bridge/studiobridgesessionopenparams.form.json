@@ -1,0 +1,36 @@
+{
+  "id": "StudioBridgeSessionOpenParams",
+  "fields": [
+    {
+      "id": "contentType",
+      "title": "ContentType",
+      "dataType": "object",
+      "isRequired": true
+    },
+    {
+      "id": "contentVersion",
+      "title": "ContentVersion",
+      "dataType": "object",
+      "isRequired": true
+    },
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    },
+    {
+      "id": "requestedLeaseSeconds",
+      "title": "RequestedLeaseSeconds",
+      "dataType": "int",
+      "isRequired": true
+    },
+    {
+      "id": "snapshot",
+      "title": "Snapshot",
+      "dataType": "object",
+      "isRequired": true
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSessionOpenParams"
+}

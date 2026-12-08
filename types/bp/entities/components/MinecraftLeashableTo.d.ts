@@ -11,7 +11,7 @@
  * 
  * minecraft:leashable_to Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
+Boat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/boat.json
 
 "minecraft:leashable_to": {}
 

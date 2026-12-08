@@ -26,8 +26,15 @@ export { default as ParticleAppearanceBillboard } from './ParticleAppearanceBill
 export { default as ParticleAppearanceBillboardFlipbookData } from './ParticleAppearanceBillboardFlipbookData';
 export { default as ParticleAppearanceBillboardFlipbookData1210Misc } from './ParticleAppearanceBillboardFlipbookData1210Misc';
 export { default as ParticleAppearanceTinting } from './ParticleAppearanceTinting';
+export { default as ParticleCurveBezier } from './ParticleCurveBezier';
 export { default as ParticleCurveBezierChain } from './ParticleCurveBezierChain';
+export { default as ParticleCurveBezierChainNode } from './ParticleCurveBezierChainNode';
 export { default as ParticleCurveBezierChainNodeProxy } from './ParticleCurveBezierChainNodeProxy';
+export { default as ParticleCurveCatmullRom } from './ParticleCurveCatmullRom';
+export { default as ParticleCurveChainEntry } from './ParticleCurveChainEntry';
+export { default as ParticleCurveLegacyBezierNodes } from './ParticleCurveLegacyBezierNodes';
+export { default as ParticleCurveLegacyCatmullRomNodes } from './ParticleCurveLegacyCatmullRomNodes';
+export { default as ParticleCurveLegacyLinearNodes } from './ParticleCurveLegacyLinearNodes';
 export { default as ParticleCurveLinear } from './ParticleCurveLinear';
 export { default as ParticleDocument } from './ParticleDocument';
 export { default as ParticleEffect } from './ParticleEffect';

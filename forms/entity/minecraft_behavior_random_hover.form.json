@@ -43,47 +43,20 @@
         "max": 0,
         "min": 0
       },
-      "subFormId": "block/intrange",
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.random_hover/",
-            "content": [
-              1,
-              4
-            ]
-          }
-        ]
-      }
+      "subFormId": "block/intrange"
     },
     {
       "id": "interval",
       "title": "Interval",
       "description": "A random value to determine when to randomly move somewhere. This has a 1/interval chance to choose this goal",
       "dataType": "int",
-      "defaultValue": 120,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.random_hover/",
-            "content": 1
-          }
-        ]
-      }
+      "defaultValue": 120
     },
     {
       "id": "priority",
       "title": "Priority",
       "dataType": "int",
       "defaultValue": 0,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.random_hover/",
-            "content": 9
-          }
-        ]
-      },
       "description": "As priority approaches 0, the priority is increased. The higher the priority, the sooner this behavior will be executed as a goal."
     },
     {
@@ -98,68 +71,27 @@
       "title": "Xz Dist",
       "description": "Distance in blocks on ground that the mob will look for a new spot to move to. Must be at least 1",
       "dataType": "int",
-      "defaultValue": 10,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.random_hover/",
-            "content": 8
-          }
-        ]
-      }
+      "defaultValue": 10
     },
     {
       "id": "y_dist",
       "title": "y Dist",
       "description": "Distance in blocks that the mob will look up or down for a new spot to move to. Must be at least 1",
       "dataType": "int",
-      "defaultValue": 7,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.random_hover/",
-            "content": 8
-          }
-        ]
-      }
+      "defaultValue": 7
     },
     {
       "id": "y_offset",
       "title": "y Offset",
       "description": "Height in blocks to add to the selected target position",
       "dataType": "float",
-      "defaultValue": 0,
-      "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:behavior.random_hover/",
-            "content": -1
-          }
-        ]
-      }
+      "defaultValue": 0
     }
   ],
   "note": "In format version 1.26.20, `hover_height` must be specified as a Float Range object (an object with `range_min` / `range_max`). Legacy scalar or array forms no longer parse.",
   "description": "Allows the mob to hover around randomly, close to the surface.",
   "title": "Entity Random Hover Behavior",
-  "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:behavior.random_hover/",
-        "content": {
-          "hover_height": [
-            1,
-            4
-          ],
-          "y_dist": 8,
-          "interval": 1,
-          "xz_dist": 8,
-          "priority": 9,
-          "y_offset": -1
-        }
-      }
-    ]
-  },
+  "samples": {},
   "id": "minecraft:behavior.random_hover",
   "dataVersion": "1.26.20"
 }

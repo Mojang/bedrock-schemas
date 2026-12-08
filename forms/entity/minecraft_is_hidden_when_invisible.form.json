@@ -16,12 +16,6 @@
   "fields": [],
   "title": "Is Hidden When Invisible",
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:is_hidden_when_invisible/",
-        "content": {}
-      }
-    ],
     "/vanilla/behavior_pack/entities/armor_stand.json": [
       {
         "path": "/minecraft:entity/components/minecraft:is_hidden_when_invisible/",
@@ -41,6 +35,12 @@
       }
     ],
     "/vanilla/behavior_pack/entities/bogged.json": [
+      {
+        "path": "/minecraft:entity/components/minecraft:is_hidden_when_invisible/",
+        "content": {}
+      }
+    ],
+    "/vanilla/behavior_pack/entities/breeze.json": [
       {
         "path": "/minecraft:entity/components/minecraft:is_hidden_when_invisible/",
         "content": {}

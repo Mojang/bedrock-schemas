@@ -72,7 +72,7 @@
     },
     "presets": {
       "title": "Presets",
-      "description": "Defines how this entity behaves when leashed to another entity. The first preset which \"filter\" conditions are met will be applied; if none match, a default configuration is used instead.\n\nSample values:\n• boat: [{\"filter\":{\"subject\":\"other\",\"test\":\"is_family...",
+      "description": "Defines how this entity behaves when leashed to another entity. The server selects the first preset whose \"filter\" conditions are met when the entity is leashed; if none match, a default configuration is used instead. The selection is retained until the entity is unleashed, including when transferring the leash to another holder.\n\nSample values:\n• boat: [{\"filter\":{\"subject\":\"other\",\"test\":\"is_family...",
       "type": "array",
       "items": {
         "type": "object",

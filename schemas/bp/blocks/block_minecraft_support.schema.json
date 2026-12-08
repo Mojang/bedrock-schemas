@@ -6,7 +6,7 @@
   "properties": {
     "shape": {
       "title": "Shape",
-      "description": "Required field. The type of support shape for this block.\n\nSample values:\n• black_concrete_stairs.block: stair",
+      "description": "Required field. The type of support shape for this block.",
       "type": "string",
       "enum": [
         "fence",

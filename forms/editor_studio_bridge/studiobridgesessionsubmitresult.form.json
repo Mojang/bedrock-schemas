@@ -1,0 +1,29 @@
+{
+  "id": "StudioBridgeSessionSubmitResult",
+  "fields": [
+    {
+      "id": "decision",
+      "title": "Decision",
+      "dataType": "object",
+      "isRequired": true
+    },
+    {
+      "id": "diagnostics",
+      "title": "Diagnostics",
+      "dataType": "object"
+    },
+    {
+      "id": "editSessionId",
+      "title": "EditSessionId",
+      "dataType": "string",
+      "defaultValue": ""
+    },
+    {
+      "id": "state",
+      "title": "State",
+      "dataType": "object",
+      "isRequired": true
+    }
+  ],
+  "title": "Editor Studio Bridge StudioBridgeSessionSubmitResult"
+}

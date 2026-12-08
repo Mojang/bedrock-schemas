@@ -11,17 +11,17 @@
  * 
  * minecraft:behavior.random_look_around Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:behavior.random_look_around": {
-  "priority": 8
-}
-
-
 Blaze - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/blaze.json
 
 "minecraft:behavior.random_look_around": {
   "priority": 5
+}
+
+
+Bogged - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bogged.json
+
+"minecraft:behavior.random_look_around": {
+  "priority": 8
 }
 
 
@@ -72,9 +72,9 @@ export default interface MinecraftBehaviorRandomLookAround {
    * goal.
    * 
    * Sample Values:
-   * Allay: 8
-   *
    * Blaze: 5
+   *
+   * Bogged: 8
    *
    *
    * Cave Spider: 7
@@ -87,6 +87,20 @@ export default interface MinecraftBehaviorRandomLookAround {
    * The probability of randomly looking around.
    */
   probability?: number;
+
+  /**
+   * @remarks
+   * The maximum speed, in degrees per second, at which the mob turns
+   * its head left or right (yaw) toward the random direction.
+   */
+  turn_speed_horizontal?: number;
+
+  /**
+   * @remarks
+   * The maximum speed, in degrees per second, at which the mob turns
+   * its head up or down (pitch) toward the random direction.
+   */
+  turn_speed_vertical?: number;
 
 }
 

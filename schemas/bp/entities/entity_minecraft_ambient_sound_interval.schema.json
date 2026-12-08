@@ -6,13 +6,13 @@
   "properties": {
     "event_name": {
       "title": "Event Name",
-      "description": "Level sound event to be played as the ambient sound.\n\nSample values:\n• allay: ambient",
+      "description": "Level sound event to be played as the ambient sound.\n\nSample values:\n• breeze: ambient",
       "type": "string",
       "default": "ambient"
     },
     "event_names": {
       "title": "Event Names",
-      "description": "List of dynamic level sound events, with conditions for choosing between them. Evaluated in order, first one wins. If none evaluate to true, 'event_name' will take precedence.\n\nSample values:\n• allay: [{\"condition\":\"query.is_using_item\",\"event_name...\n• breeze: [{\"condition\":\"!query.is_on_ground\",\"event_name...",
+      "description": "List of dynamic level sound events, with conditions for choosing between them. Evaluated in order, first one wins. If none evaluate to true, 'event_name' will take precedence.\n\nSample values:\n• breeze: [{\"condition\":\"!query.is_on_ground\",\"event_name...\n• chicken: [{\"condition\":\"query.is_baby\",\"event_name\":\"amb...",
       "type": "array",
       "items": {
         "type": "object",

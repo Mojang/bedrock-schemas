@@ -36,12 +36,6 @@
       "description": "The default follow range in blocks. Entities will attempt to stay within this radius of their target.",
       "dataType": "int",
       "samples": {
-        "/vanilla/behavior_pack/entities/allay.json": [
-          {
-            "path": "/minecraft:entity/components/minecraft:follow_range/",
-            "content": 1024
-          }
-        ],
         "/vanilla/behavior_pack/entities/blaze.json": [
           {
             "path": "/minecraft:entity/components/minecraft:follow_range/",
@@ -61,6 +55,12 @@
           }
         ],
         "/vanilla/behavior_pack/entities/elder_guardian.json": [
+          {
+            "path": "/minecraft:entity/components/minecraft:follow_range/",
+            "content": 16
+          }
+        ],
+        "/vanilla/behavior_pack/entities/guardian.json": [
           {
             "path": "/minecraft:entity/components/minecraft:follow_range/",
             "content": 16
@@ -91,19 +91,17 @@
             "path": "/minecraft:entity/components/minecraft:follow_range/",
             "content": 16
           }
+        ],
+        "/vanilla/behavior_pack/entities/guardian.json": [
+          {
+            "path": "/minecraft:entity/components/minecraft:follow_range/",
+            "content": 16
+          }
         ]
       }
     }
   ],
   "samples": {
-    "/vanilla/behavior_pack/entities/allay.json": [
-      {
-        "path": "/minecraft:entity/components/minecraft:follow_range/",
-        "content": {
-          "value": 1024
-        }
-      }
-    ],
     "/vanilla/behavior_pack/entities/blaze.json": [
       {
         "path": "/minecraft:entity/components/minecraft:follow_range/",
@@ -131,6 +129,15 @@
       }
     ],
     "/vanilla/behavior_pack/entities/elder_guardian.json": [
+      {
+        "path": "/minecraft:entity/components/minecraft:follow_range/",
+        "content": {
+          "max": 16,
+          "value": 16
+        }
+      }
+    ],
+    "/vanilla/behavior_pack/entities/guardian.json": [
       {
         "path": "/minecraft:entity/components/minecraft:follow_range/",
         "content": {

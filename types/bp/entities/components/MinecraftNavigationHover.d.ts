@@ -10,19 +10,6 @@
  * Entity Components Documentation - minecraft:navigation.hover
  * 
  * minecraft:navigation.hover Samples
-
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:navigation.hover": {
-  "avoid_damage_blocks": true,
-  "can_pass_doors": false,
-  "can_path_from_air": true,
-  "avoid_sun": false,
-  "avoid_water": true,
-  "can_path_over_water": true,
-  "can_sink": false
-}
-
  */
 
 import * as jsoncommon from '../../../common';
@@ -39,10 +26,6 @@ export default interface MinecraftNavigationHover {
    * @remarks
    * Tells the pathfinder to avoid blocks that cause damage when
    * finding a path
-   * 
-   * Sample Values:
-   * Allay: true
-   *
    */
   avoid_damage_blocks?: boolean;
 
@@ -63,10 +46,6 @@ export default interface MinecraftNavigationHover {
   /**
    * @remarks
    * Tells the pathfinder to avoid water when creating a path
-   * 
-   * Sample Values:
-   * Allay: true
-   *
    */
   avoid_water?: boolean;
 
@@ -121,10 +100,6 @@ export default interface MinecraftNavigationHover {
    * @remarks
    * Tells the pathfinder that it can start pathing when in the 
    * air
-   * 
-   * Sample Values:
-   * Allay: true
-   *
    */
   can_path_from_air?: boolean;
 
@@ -139,10 +114,6 @@ export default interface MinecraftNavigationHover {
    * @remarks
    * Tells the pathfinder whether or not it can travel on the surface of
    * the water
-   * 
-   * Sample Values:
-   * Allay: true
-   *
    */
   can_path_over_water?: boolean;
 

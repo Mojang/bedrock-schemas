@@ -11,32 +11,6 @@
  * 
  * minecraft:damage_sensor Samples
 
-Allay - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/allay.json
-
-"minecraft:damage_sensor": {
-  "triggers": [
-    {
-      "deals_damage": "no",
-      "on_damage": {
-        "filters": {
-          "all_of": [
-            {
-              "subject": "other",
-              "test": "is_family",
-              "value": "player"
-            },
-            {
-              "subject": "other",
-              "test": "is_owner"
-            }
-          ]
-        }
-      }
-    }
-  ]
-}
-
-
 Bat - https://github.com/Mojang/bedrock-samples/tree/preview/behavior_pack/entities/bat.json
 
 "minecraft:damage_sensor": {
@@ -93,8 +67,6 @@ export default interface MinecraftDamageSensor {
    * of damage.
    * 
    * Sample Values:
-   * Allay: [{"deals_damage":"no","on_damage":{"filters":{"all_of":[{"subject":"other","test":"is_family","value":"player"},{"subject":"other","test":"is_owner"}]}}}]
-   *
    * Bat: {"cause":"fall","deals_damage":"no"}
    *
    *

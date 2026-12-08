@@ -107,6 +107,27 @@
       "type": "boolean",
       "default": false
     },
+    "lifetime": {
+      "title": "Lifetime",
+      "description": "Duration range, in seconds, for how long the projectile remains alive. A duration is picked at random from the range when the projectile spawns. When it elapses, the `on_expire` effects run and the projectile is removed. If omitted, the projectile never expires.",
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        {
+          "$ref": "../../common/floatrange.schema.json"
+        }
+      ],
+      "x-runtime-constraint-description": "Check that the limits imposed on the range (minimum, maximum and maximum distance between values) are respected"
+    },
     "lightning": {
       "title": "Lightning",
       "description": "If `true`, the projectile can channel a lightning bolt when it hits an entity during a thunderstorm.",
@@ -179,6 +200,11 @@
           }
         }
       ]
+    },
+    "on_expire": {
+      "title": "Expire",
+      "description": "Map of effects that run at the projectile's position when its `lifetime` elapses before the projectile is removed. Each key is an effect name and its value is that effect's configuration. Requires `lifetime`.",
+      "$ref": "./entity_onexpirecommandsstorage.schema.json"
     },
     "on_fire_time": {
       "title": "Fire Time",
