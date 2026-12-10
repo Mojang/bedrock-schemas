@@ -56,8 +56,7 @@
     "damage_range": {
       "title": "Damage Range",
       "description": "How close a hostile entity must be to have the damage applied.\n\nSample values:\n• magma_cube: 0.15",
-      "type": "number",
-      "default": 0.2
+      "type": "number"
     },
     "use_self_as_damage_source": {
       "title": "Use Self As Damage Source",
@@ -71,6 +70,28 @@
       "type": "number",
       "default": 0
     },
+    "damage_range_max": {
+      "title": "Damage Range Max",
+      "description": "The outer boundary of the damage area, measured from this entity's center, targets that intersect this shape have the damage applied, unless they also intersect `damage_range_min`.",
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "default": "[0.2, 0.2]"
+    },
+    "damage_range_min": {
+      "title": "Damage Range Min",
+      "description": "The inner boundary of the damage area, measured from this entity's center, targets that intersect this shape are not damaged.",
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "default": "[0, 0]"
+    },
     "death_message_override": {
       "title": "Death Message Override",
       "description": "A localization key to use as the death message when the area attack kills an entity. If empty, the default death message for the damage cause is used.",
@@ -81,6 +102,12 @@
       "description": "If the entity should play their attack sound when attacking a target.",
       "type": "boolean",
       "default": true
+    },
+    "shape": {
+      "title": "Shape",
+      "description": "Shape of the area around the entity: `box`, `sphere`, `cylinder` or `ellipsoid`. For `box`, `cylinder` and `ellipsoid`, the ranges are horizontal and vertical distances; `sphere` uses only the horizontal distance as its radius.",
+      "type": "string",
+      "default": "box"
     }
   }
 }

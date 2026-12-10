@@ -154,12 +154,21 @@ export interface MinecraftEntitySensorSubsensors {
    */
   minimum_count?: number;
 
+  range?: string;
+
   /**
    * @remarks
    * The maximum horizontal and vertical distance another entity can
    * be from this and have the filters checked against it.
    */
-  range?: number[];
+  range_max?: number[];
+
+  /**
+   * @remarks
+   * The minimum horizontal and vertical distance another entity has
+   * to be from this and have the filters checked against it.
+   */
+  range_min?: number[];
 
   /**
    * @remarks
@@ -167,6 +176,21 @@ export interface MinecraftEntitySensorSubsensors {
    * the events to send.
    */
   require_all?: boolean;
+
+  /**
+   * @remarks
+   * Shape of the area around the entity: `box`, `sphere`, `cylinder` or
+   * `ellipsoid`. For `box`, `cylinder` and `ellipsoid`, the ranges are
+   * horizontal and vertical distances; `sphere` uses only the
+   * horizontal distance as its radius.
+   */
+  shape?: string;
+
+  /**
+   * @remarks
+   * Trigger the event for each entity that meets the conditions.
+   */
+  trigger_for_each_entity?: boolean;
 
   /**
    * @remarks

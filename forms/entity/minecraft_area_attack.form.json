@@ -290,7 +290,6 @@
           }
         ]
       },
-      "defaultValue": 0.2,
       "title": "Damage Range"
     },
     {
@@ -321,6 +320,20 @@
       }
     },
     {
+      "id": "damage_range_max",
+      "title": "Damage Range Max",
+      "description": "The outer boundary of the damage area, measured from this entity's center, targets that intersect this shape have the damage applied, unless they also intersect `damage_range_min`.",
+      "defaultValue": "[0.2, 0.2]",
+      "dataType": "point2"
+    },
+    {
+      "id": "damage_range_min",
+      "title": "Damage Range Min",
+      "description": "The inner boundary of the damage area, measured from this entity's center, targets that intersect this shape are not damaged.",
+      "defaultValue": "[0, 0]",
+      "dataType": "point2"
+    },
+    {
       "id": "death_message_override",
       "title": "Death Message Override",
       "description": "A localization key to use as the death message when the area attack kills an entity. If empty, the default death message for the damage cause is used.",
@@ -332,6 +345,13 @@
       "description": "If the entity should play their attack sound when attacking a target.",
       "defaultValue": true,
       "dataType": "boolean"
+    },
+    {
+      "id": "shape",
+      "title": "Shape",
+      "description": "Shape of the area around the entity: `box`, `sphere`, `cylinder` or `ellipsoid`. For `box`, `cylinder` and `ellipsoid`, the ranges are horizontal and vertical distances; `sphere` uses only the horizontal distance as its radius.",
+      "defaultValue": "box",
+      "dataType": "string"
     }
   ],
   "description": "A component that does damage to entities that get within range.",

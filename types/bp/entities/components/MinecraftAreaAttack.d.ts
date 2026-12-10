@@ -196,6 +196,23 @@ export default interface MinecraftAreaAttack {
 
   /**
    * @remarks
+   * The outer boundary of the damage area, measured from this
+   * entity's center, targets that intersect this shape have the
+   * damage applied, unless they also intersect 
+   * `damage_range_min`.
+   */
+  damage_range_max?: number[];
+
+  /**
+   * @remarks
+   * The inner boundary of the damage area, measured from this
+   * entity's center, targets that intersect this shape are not
+   * damaged.
+   */
+  damage_range_min?: number[];
+
+  /**
+   * @remarks
    * A localization key to use as the death message when the area
    * attack kills an entity. If empty, the default death message for
    * the damage cause is used.
@@ -221,6 +238,15 @@ export default interface MinecraftAreaAttack {
    * target.
    */
   play_attack_sound?: boolean;
+
+  /**
+   * @remarks
+   * Shape of the area around the entity: `box`, `sphere`, `cylinder` or
+   * `ellipsoid`. For `box`, `cylinder` and `ellipsoid`, the ranges are
+   * horizontal and vertical distances; `sphere` uses only the
+   * horizontal distance as its radius.
+   */
+  shape?: string;
 
   /**
    * @remarks

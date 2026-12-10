@@ -99,8 +99,8 @@
             "type": "integer",
             "default": 1
           },
-          "range": {
-            "title": "Range",
+          "range_max": {
+            "title": "Range Max",
             "description": "The maximum horizontal and vertical distance another entity can be from this and have the filters checked against it.",
             "type": "array",
             "items": {
@@ -110,9 +110,32 @@
             "maxItems": 2,
             "default": "[10, 10]"
           },
+          "range_min": {
+            "title": "Range Min",
+            "description": "The minimum horizontal and vertical distance another entity has to be from this and have the filters checked against it.",
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2,
+            "default": "[0, 0]"
+          },
           "require_all": {
             "title": "Require All",
             "description": "If true requires all nearby entities to pass the filter conditions for the events to send.",
+            "type": "boolean",
+            "default": false
+          },
+          "shape": {
+            "title": "Shape",
+            "description": "Shape of the area around the entity: `box`, `sphere`, `cylinder` or `ellipsoid`. For `box`, `cylinder` and `ellipsoid`, the ranges are horizontal and vertical distances; `sphere` uses only the horizontal distance as its radius.",
+            "type": "string",
+            "default": "box"
+          },
+          "trigger_for_each_entity": {
+            "title": "Trigger For Each Entity",
+            "description": "Trigger the event for each entity that meets the conditions.",
             "type": "boolean",
             "default": false
           },
@@ -121,6 +144,10 @@
             "description": "Vertical offset applied to the entity's position when computing the distance from other entities.",
             "type": "number",
             "default": 0
+          },
+          "range": {
+            "title": "Range",
+            "type": "string"
           }
         }
       }
